@@ -1680,5 +1680,30 @@
                 "words": ["SAUCE", "SIX", "SAS", "CESSE"]
             }
         ]
+    },
+    {
+        "date": "2026-11-29",
+        "groups": [
+            {
+                "name": "Dans la bouche",
+                "emoji": "👄",
+                "words": ["LANGUE", "PALAIS", "GENCIVE", "LUETTE"]
+            },
+            {
+                "name": "Parties d'une montre",
+                "emoji": "⌚",
+                "words": ["CADRAN", "BRACELET", "BOÎTIER", "COURONNE"]
+            },
+            {
+                "name": "Casse-___",
+                "emoji": "🔨",
+                "words": ["NOIX", "CROÛTE", "COU", "PIEDS"]
+            },
+            {
+                "name": "Désignent un sommet",
+                "emoji": "🏔️",
+                "words": ["AIGUILLE", "DENT", "DÔME", "BALLON"]
+            }
+        ]
     }
 ]
