@@ -1705,5 +1705,30 @@
                 "words": ["AIGUILLE", "DENT", "DÔME", "BALLON"]
             }
         ]
+    },
+    {
+        "date": "2026-11-30",
+        "groups": [
+            {
+                "name": "Se plient",
+                "emoji": "☂️",
+                "words": ["ÉVENTAIL", "PARAPLUIE", "TRANSAT", "PARAVENT"]
+            },
+            {
+                "name": "Ont des dents",
+                "emoji": "🦷",
+                "words": ["PEIGNE", "SCIE", "RÂTEAU", "FOURCHETTE"]
+            },
+            {
+                "name": "Ont des ailes",
+                "emoji": "🕊️",
+                "words": ["MOULIN", "NEZ", "CHÂTEAU", "AVION"]
+            },
+            {
+                "name": "Nœud ___",
+                "emoji": "🎀",
+                "words": ["PAPILLON", "COULANT", "PLAT", "MARIN"]
+            }
+        ]
     }
 ]
