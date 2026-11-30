@@ -1730,5 +1730,31 @@
                 "words": ["PAPILLON", "COULANT", "PLAT", "MARIN"]
             }
         ]
+    },
+    {
+        "date": "2026-12-01",
+        "author": "LesOH!",
+        "groups": [
+            {
+                "name": "Herbes aromatiques",
+                "emoji": "🌿",
+                "words": ["MENTHE", "CORIANDRE", "CIBOULETTE", "BASILIC"]
+            },
+            {
+                "name": "Nuances de couleur",
+                "emoji": "🎨",
+                "words": ["SAUMON", "CANARD", "MAUVE", "ROSE"]
+            },
+            {
+                "name": "Le CH se prononce K",
+                "emoji": "🔊",
+                "words": ["ORCHIDÉE", "ÉCHO", "CHŒUR", "CHAOS"]
+            },
+            {
+                "name": "Cachent une couleur",
+                "emoji": "🕵️",
+                "words": ["PEIGNOIR", "VERTIGE", "BRUNCH", "PROSE"]
+            }
+        ]
     }
 ]
