@@ -1756,5 +1756,30 @@
                 "words": ["PEIGNOIR", "VERTIGE", "BRUNCH", "PROSE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-02",
+        "groups": [
+            {
+                "name": "Poissons d'eau douce",
+                "emoji": "🐟",
+                "words": ["BROCHET", "SANDRE", "TANCHE", "PERCHE"]
+            },
+            {
+                "name": "Se tendent",
+                "emoji": "🏹",
+                "words": ["PIÈGE", "OREILLE", "ARC", "FILET"]
+            },
+            {
+                "name": "Os du corps humain",
+                "emoji": "🦴",
+                "words": ["ATLAS", "ENCLUME", "ÉTRIER", "RADIUS"]
+            },
+            {
+                "name": "Commencent une locution latine",
+                "emoji": "🏛️",
+                "words": ["CARPE", "VICE", "NOTA", "ALTER"]
+            }
+        ]
     }
 ]
