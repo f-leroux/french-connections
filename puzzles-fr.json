@@ -1781,5 +1781,30 @@
                 "words": ["CARPE", "VICE", "NOTA", "ALTER"]
             }
         ]
+    },
+    {
+        "date": "2026-12-03",
+        "groups": [
+            {
+                "name": "Synonymes de boue",
+                "emoji": "🥾",
+                "words": ["FANGE", "GADOUE", "BOURBE", "BOUILLASSE"]
+            },
+            {
+                "name": "Parties d'un escalier",
+                "emoji": "🪜",
+                "words": ["MARCHE", "PALIER", "RAMPE", "LIMON"]
+            },
+            {
+                "name": "Dégustation du vin",
+                "emoji": "🍷",
+                "words": ["NEZ", "BOUCHE", "LARMES", "ATTAQUE"]
+            },
+            {
+                "name": "Garde-___",
+                "emoji": "🛡️",
+                "words": ["MANGER", "FOU", "BOUE", "ROBE"]
+            }
+        ]
     }
 ]
