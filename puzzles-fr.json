@@ -1806,5 +1806,30 @@
                 "words": ["MANGER", "FOU", "BOUE", "ROBE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-04",
+        "groups": [
+            {
+                "name": "Sports d'hiver",
+                "emoji": "⛷️",
+                "words": ["LUGE", "BIATHLON", "CURLING", "BOBSLEIGH"]
+            },
+            {
+                "name": "Ont une queue",
+                "emoji": "🎹",
+                "words": ["PIANO", "COMÈTE", "CERISE", "CASSEROLE"]
+            },
+            {
+                "name": "Mots venus du norvégien",
+                "emoji": "🇳🇴",
+                "words": ["SKI", "FJORD", "KRILL", "LEMMING"]
+            },
+            {
+                "name": "Contiennent les cinq voyelles",
+                "emoji": "🔤",
+                "words": ["OISEAU", "ÉQUATION", "BOULANGERIE", "AUTOMOBILE"]
+            }
+        ]
     }
 ]
