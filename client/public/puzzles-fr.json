@@ -1831,5 +1831,30 @@
                 "words": ["OISEAU", "ÉQUATION", "BOULANGERIE", "AUTOMOBILE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-05",
+        "groups": [
+            {
+                "name": "Pour écrire ou dessiner",
+                "emoji": "✏️",
+                "words": ["STYLO", "CRAYON", "CRAIE", "FUSAIN"]
+            },
+            {
+                "name": "Chapeaux",
+                "emoji": "🎩",
+                "words": ["BÉRET", "CANOTIER", "FEUTRE", "MELON"]
+            },
+            {
+                "name": "Cucurbitacées",
+                "emoji": "🥒",
+                "words": ["COURGETTE", "CONCOMBRE", "PASTÈQUE", "COLOQUINTE"]
+            },
+            {
+                "name": "Commencent par un récipient",
+                "emoji": "🫙",
+                "words": ["POTIRON", "BOLIDE", "VASELINE", "BIDONVILLE"]
+            }
+        ]
     }
 ]
