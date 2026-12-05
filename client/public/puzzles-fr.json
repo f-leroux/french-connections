@@ -1856,5 +1856,30 @@
                 "words": ["POTIRON", "BOLIDE", "VASELINE", "BIDONVILLE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-06",
+        "groups": [
+            {
+                "name": "Formes géométriques",
+                "emoji": "🔷",
+                "words": ["LOSANGE", "HEXAGONE", "OVALE", "RECTANGLE"]
+            },
+            {
+                "name": "Au cirque",
+                "emoji": "🎪",
+                "words": ["CHAPITEAU", "JONGLEUR", "PISTE", "TRAPÈZE"]
+            },
+            {
+                "name": "Se frappent",
+                "emoji": "🔨",
+                "words": ["GONG", "MONNAIE", "CHAMPAGNE", "BALLE"]
+            },
+            {
+                "name": "___ polaire",
+                "emoji": "🐻‍❄️",
+                "words": ["CERCLE", "ÉTOILE", "OURS", "LAINE"]
+            }
+        ]
     }
 ]
