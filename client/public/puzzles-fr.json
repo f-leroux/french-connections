@@ -1881,5 +1881,30 @@
                 "words": ["CERCLE", "ÉTOILE", "OURS", "LAINE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-07",
+        "groups": [
+            {
+                "name": "Huiles végétales",
+                "emoji": "🫒",
+                "words": ["OLIVE", "COLZA", "ARACHIDE", "LIN"]
+            },
+            {
+                "name": "Se fument",
+                "emoji": "💨",
+                "words": ["CIGARE", "SAUMON", "MAGRET", "HARENG"]
+            },
+            {
+                "name": "Fibres naturelles",
+                "emoji": "🧶",
+                "words": ["SOIE", "JUTE", "SISAL", "ALPAGA"]
+            },
+            {
+                "name": "Personnages de Tintin",
+                "emoji": "🚀",
+                "words": ["HADDOCK", "TOURNESOL", "LAMPION", "TAPIOCA"]
+            }
+        ]
     }
 ]
