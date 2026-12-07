@@ -1906,5 +1906,30 @@
                 "words": ["HADDOCK", "TOURNESOL", "LAMPION", "TAPIOCA"]
             }
         ]
+    },
+    {
+        "date": "2026-12-08",
+        "groups": [
+            {
+                "name": "Parties d'une fleur",
+                "emoji": "🌸",
+                "words": ["PÉTALE", "PISTIL", "ÉTAMINE", "SÉPALE"]
+            },
+            {
+                "name": "Fou, familièrement",
+                "emoji": "🤪",
+                "words": ["TOQUÉ", "CINGLÉ", "TIMBRÉ", "MARTEAU"]
+            },
+            {
+                "name": "Éléments d'un piano",
+                "emoji": "🎹",
+                "words": ["PÉDALE", "ÉTOUFFOIR", "CLAVIER", "PUPITRE"]
+            },
+            {
+                "name": "Une lettre + un prénom",
+                "emoji": "🔤",
+                "words": ["SÈVE", "SIRÈNE", "PANNE", "CALICE"]
+            }
+        ]
     }
 ]
