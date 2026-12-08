@@ -1931,5 +1931,30 @@
                 "words": ["SÈVE", "SIRÈNE", "PANNE", "CALICE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-09",
+        "groups": [
+            {
+                "name": "Arbres feuillus",
+                "emoji": "🌳",
+                "words": ["CHÊNE", "HÊTRE", "ÉRABLE", "TILLEUL"]
+            },
+            {
+                "name": "Épreuves du décathlon",
+                "emoji": "🏅",
+                "words": ["HAIES", "POIDS", "JAVELOT", "LONGUEUR"]
+            },
+            {
+                "name": "On les bat",
+                "emoji": "🥁",
+                "words": ["CARTES", "ŒUFS", "RECORD", "MESURE"]
+            },
+            {
+                "name": "Tomber ___",
+                "emoji": "⬇️",
+                "words": ["POMMES", "OS", "PANNEAU", "CHARME"]
+            }
+        ]
     }
 ]
