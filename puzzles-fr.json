@@ -1956,5 +1956,30 @@
                 "words": ["POMMES", "OS", "PANNEAU", "CHARME"]
             }
         ]
+    },
+    {
+        "date": "2026-12-10",
+        "groups": [
+            {
+                "name": "Parties du cœur",
+                "emoji": "🫀",
+                "words": ["OREILLETTE", "VENTRICULE", "MYOCARDE", "VALVULE"]
+            },
+            {
+                "name": "Ont un col",
+                "emoji": "👔",
+                "words": ["BOUTEILLE", "CHEMISE", "FÉMUR", "UTÉRUS"]
+            },
+            {
+                "name": "Treize desserts provençaux",
+                "emoji": "🎄",
+                "words": ["NOUGAT", "POMPE", "DATTE", "MENDIANT"]
+            },
+            {
+                "name": "Se prononcent comme une lettre grecque",
+                "emoji": "🏛️",
+                "words": ["ROT", "TÔT", "MUE", "NUE"]
+            }
+        ]
     }
 ]
