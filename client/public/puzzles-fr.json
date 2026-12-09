@@ -1981,5 +1981,31 @@
                 "words": ["ROT", "TÔT", "MUE", "NUE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-11",
+        "author": "Nicolas",
+        "groups": [
+            {
+                "name": "Parties d'un ukulélé",
+                "emoji": "🎸",
+                "words": ["MANCHE", "CORDE", "CORPS", "TÊTE"]
+            },
+            {
+                "name": "Parties d'un vêtement",
+                "emoji": "👕",
+                "words": ["COL", "POCHE", "PAN", "BOUTON"]
+            },
+            {
+                "name": "Parties d'un formulaire",
+                "emoji": "📝",
+                "words": ["MENU", "TEXTE", "CHAMP", "LISTE"]
+            },
+            {
+                "name": "___ postal(e)",
+                "emoji": "📮",
+                "words": ["TRAIN", "CODE", "BANQUE", "COMPTE"]
+            }
+        ]
     }
 ]
