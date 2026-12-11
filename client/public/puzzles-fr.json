@@ -2007,5 +2007,30 @@
                 "words": ["TRAIN", "CODE", "BANQUE", "COMPTE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-12",
+        "groups": [
+            {
+                "name": "Arbres fruitiers",
+                "emoji": "🍒",
+                "words": ["POMMIER", "CERISIER", "FIGUIER", "PRUNIER"]
+            },
+            {
+                "name": "Ont des aiguilles",
+                "emoji": "🕰️",
+                "words": ["SAPIN", "HORLOGE", "SERINGUE", "BOUSSOLE"]
+            },
+            {
+                "name": "Soldats de la Grande Armée",
+                "emoji": "🎖️",
+                "words": ["HUSSARD", "DRAGON", "CUIRASSIER", "GRENADIER"]
+            },
+            {
+                "name": "Faire le ___",
+                "emoji": "🤸",
+                "words": ["POIRIER", "ZOUAVE", "PAON", "MUR"]
+            }
+        ]
     }
 ]
