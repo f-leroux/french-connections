@@ -2032,5 +2032,31 @@
                 "words": ["POIRIER", "ZOUAVE", "PAON", "MUR"]
             }
         ]
+    },
+    {
+        "date": "2026-12-13",
+        "author": "Paul",
+        "groups": [
+            {
+                "name": "Matériel scolaire",
+                "emoji": "✏️",
+                "words": ["COLLE", "FEUILLE", "RÈGLE", "LIVRE"]
+            },
+            {
+                "name": "Activités créatives",
+                "emoji": "🎨",
+                "words": ["BRICOLAGE", "PEINTURE", "DANSE", "MUSIQUE"]
+            },
+            {
+                "name": "Sortes de cartes",
+                "emoji": "🪪",
+                "words": ["IDENTITÉ", "VISITE", "GRISE", "CANTINE"]
+            },
+            {
+                "name": "Casser ___",
+                "emoji": "🔨",
+                "words": ["VOIX", "CROÛTE", "TIRELIRE", "PIEDS"]
+            }
+        ]
     }
 ]
