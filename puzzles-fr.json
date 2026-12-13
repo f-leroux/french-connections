@@ -2058,5 +2058,30 @@
                 "words": ["VOIX", "CROÛTE", "TIRELIRE", "PIEDS"]
             }
         ]
+    },
+    {
+        "date": "2026-12-14",
+        "groups": [
+            {
+                "name": "Poisons",
+                "emoji": "☠️",
+                "words": ["ARSENIC", "CIGUË", "CURARE", "STRYCHNINE"]
+            },
+            {
+                "name": "Personnages des Trois Mousquetaires",
+                "emoji": "⚔️",
+                "words": ["PORTHOS", "ARAMIS", "D’ARTAGNAN", "MILADY"]
+            },
+            {
+                "name": "Parfums célèbres",
+                "emoji": "🌸",
+                "words": ["POISON", "OPIUM", "SHALIMAR", "ANGEL"]
+            },
+            {
+                "name": "Montagnes grecques",
+                "emoji": "⛰️",
+                "words": ["ATHOS", "OLYMPE", "PÉLION", "OSSA"]
+            }
+        ]
     }
 ]
