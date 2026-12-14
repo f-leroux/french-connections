@@ -2083,5 +2083,31 @@
                 "words": ["ATHOS", "OLYMPE", "PÉLION", "OSSA"]
             }
         ]
+    },
+    {
+        "date": "2026-12-15",
+        "author": "PasPaul",
+        "groups": [
+            {
+                "name": "Roberts célèbres",
+                "emoji": "🎬",
+                "words": ["MERLE", "D’ÉCOSSE", "DE NIRO", "PLANT"]
+            },
+            {
+                "name": "Tactiques d'échecs",
+                "emoji": "♟️",
+                "words": ["FOURCHETTE", "RAYON X", "CLOUAGE", "MOULIN"]
+            },
+            {
+                "name": "Train ___",
+                "emoji": "🚂",
+                "words": ["ÉLECTRIQUE", "TRAIN", "DE VIE", "DE SÉNATEUR"]
+            },
+            {
+                "name": "Mine ___",
+                "emoji": "⛏️",
+                "words": ["DE RIEN", "AURIFÈRE", "NAVALE", "DE CRAYON"]
+            }
+        ]
     }
 ]
