@@ -2109,5 +2109,30 @@
                 "words": ["DE RIEN", "AURIFÈRE", "NAVALE", "DE CRAYON"]
             }
         ]
+    },
+    {
+        "date": "2026-12-16",
+        "groups": [
+            {
+                "name": "Vents violents",
+                "emoji": "🌪️",
+                "words": ["TEMPÊTE", "BOURRASQUE", "CYCLONE", "TYPHON"]
+            },
+            {
+                "name": "Types de navires",
+                "emoji": "⛵",
+                "words": ["GALION", "BRICK", "GOÉLETTE", "CORVETTE"]
+            },
+            {
+                "name": "Avions Dassault",
+                "emoji": "✈️",
+                "words": ["MIRAGE", "FALCON", "MYSTÈRE", "OURAGAN"]
+            },
+            {
+                "name": "Modèles Renault",
+                "emoji": "🚗",
+                "words": ["DAUPHINE", "ESPACE", "FRÉGATE", "RAFALE"]
+            }
+        ]
     }
 ]
