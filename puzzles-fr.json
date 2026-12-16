@@ -2134,5 +2134,30 @@
                 "words": ["DAUPHINE", "ESPACE", "FRÉGATE", "RAFALE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-17",
+        "groups": [
+            {
+                "name": "Chaussures d'intérieur",
+                "emoji": "🥿",
+                "words": ["PANTOUFLE", "BABOUCHE", "CHARENTAISE", "SAVATE"]
+            },
+            {
+                "name": "Viennoiseries",
+                "emoji": "🥐",
+                "words": ["BRIOCHE", "CHOCOLATINE", "SUISSE", "CHAUSSON"]
+            },
+            {
+                "name": "Phases de la Lune",
+                "emoji": "🌙",
+                "words": ["CROISSANT", "QUARTIER", "GIBBEUSE", "PLEINE"]
+            },
+            {
+                "name": "Font un autre mot avec -ETTE",
+                "emoji": "➕",
+                "words": ["LUNE", "BAGUE", "GALE", "MOUE"]
+            }
+        ]
     }
 ]
