@@ -2159,5 +2159,31 @@
                 "words": ["LUNE", "BAGUE", "GALE", "MOUE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-18",
+        "author": "Jenni",
+        "groups": [
+            {
+                "name": "Papeterie",
+                "emoji": "📝",
+                "words": ["STYLO", "PLUME", "CAHIER", "FEUILLE"]
+            },
+            {
+                "name": "Précédés de « télé »",
+                "emoji": "📺",
+                "words": ["VISION", "GRAPHIE", "PORTATION", "PHONE"]
+            },
+            {
+                "name": "Dans les crèmes anti-âge",
+                "emoji": "🧴",
+                "words": ["COLLAGÈNE", "RÉTINOL", "PEPTIDE", "ACIDE HYALURONIQUE"]
+            },
+            {
+                "name": "Structures de l'œil",
+                "emoji": "👁️",
+                "words": ["CORNÉE", "SCLÉROTIQUE", "CHOROÏDE", "RÉTINE"]
+            }
+        ]
     }
 ]
