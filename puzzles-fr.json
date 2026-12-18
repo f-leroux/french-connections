@@ -2185,5 +2185,30 @@
                 "words": ["CORNÉE", "SCLÉROTIQUE", "CHOROÏDE", "RÉTINE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-19",
+        "groups": [
+            {
+                "name": "Parties d'une chaussure",
+                "emoji": "👟",
+                "words": ["SEMELLE", "LACET", "LANGUETTE", "ŒILLET"]
+            },
+            {
+                "name": "Harnachement du cheval",
+                "emoji": "🐴",
+                "words": ["SELLE", "MORS", "RÊNES", "SANGLE"]
+            },
+            {
+                "name": "Pièces d'armure",
+                "emoji": "🛡️",
+                "words": ["HEAUME", "CUIRASSE", "GANTELET", "JAMBIÈRE"]
+            },
+            {
+                "name": "Tourner ___",
+                "emoji": "🔄",
+                "words": ["PAGE", "BRIDE", "CASAQUE", "TALONS"]
+            }
+        ]
     }
 ]
