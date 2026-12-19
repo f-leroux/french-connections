@@ -2210,5 +2210,30 @@
                 "words": ["PAGE", "BRIDE", "CASAQUE", "TALONS"]
             }
         ]
+    },
+    {
+        "date": "2026-12-20",
+        "groups": [
+            {
+                "name": "Gâteaux",
+                "emoji": "🍰",
+                "words": ["FRAISIER", "BABA", "SAVARIN", "OPÉRA"]
+            },
+            {
+                "name": "Lors d'un orage",
+                "emoji": "⛈️",
+                "words": ["FOUDRE", "AVERSE", "GRÊLON", "TROMBE"]
+            },
+            {
+                "name": "Divinités de l'amour",
+                "emoji": "💘",
+                "words": ["ÉROS", "APHRODITE", "FREYA", "HATHOR"]
+            },
+            {
+                "name": "Rennes du Père Noël",
+                "emoji": "🦌",
+                "words": ["TONNERRE", "ÉCLAIR", "CUPIDON", "DANSEUR"]
+            }
+        ]
     }
 ]
