@@ -2235,5 +2235,31 @@
                 "words": ["TONNERRE", "ÉCLAIR", "CUPIDON", "DANSEUR"]
             }
         ]
+    },
+    {
+        "date": "2026-12-21",
+        "author": "ziz",
+        "groups": [
+            {
+                "name": "Boule de…",
+                "emoji": "🔮",
+                "words": ["CRISTAL", "PÉTANQUE", "NEIGE", "PAPIER"]
+            },
+            {
+                "name": "Termes d'échecs",
+                "emoji": "♟️",
+                "words": ["FORTERESSE", "DAME", "FOURCHETTE", "PROMOTION"]
+            },
+            {
+                "name": "Finissent par une couleur",
+                "emoji": "🎨",
+                "words": ["OUVERT", "AIGRIS", "GUIMAUVE", "PATINOIRE"]
+            },
+            {
+                "name": "Commencent comme un élément, à l'oral",
+                "emoji": "🌍",
+                "words": ["FEUTRE", "HÔPITAL", "AIRELLE", "TERMINAL"]
+            }
+        ]
     }
 ]
