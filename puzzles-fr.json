@@ -2261,5 +2261,30 @@
                 "words": ["FEUTRE", "HÔPITAL", "AIRELLE", "TERMINAL"]
             }
         ]
+    },
+    {
+        "date": "2026-12-22",
+        "groups": [
+            {
+                "name": "Instruments de percussion",
+                "emoji": "🥁",
+                "words": ["CYMBALE", "TIMBALE", "BONGO", "TAMBOURIN"]
+            },
+            {
+                "name": "Lave-linge",
+                "emoji": "🧺",
+                "words": ["TAMBOUR", "HUBLOT", "ESSORAGE", "PRÉLAVAGE"]
+            },
+            {
+                "name": "Se remontent",
+                "emoji": "⤴️",
+                "words": ["MONTRE", "MORAL", "PENTE", "COURANT"]
+            },
+            {
+                "name": "Anagrammes de capitales",
+                "emoji": "🔀",
+                "words": ["SOLO", "ORME", "MAIL", "NUITS"]
+            }
+        ]
     }
 ]
