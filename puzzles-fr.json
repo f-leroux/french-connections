@@ -2286,5 +2286,30 @@
                 "words": ["SOLO", "ORME", "MAIL", "NUITS"]
             }
         ]
+    },
+    {
+        "date": "2026-12-23",
+        "groups": [
+            {
+                "name": "Appareils électroménagers",
+                "emoji": "🔌",
+                "words": ["BOUILLOIRE", "GRILLE-PAIN", "MIXEUR", "FRITEUSE"]
+            },
+            {
+                "name": "Ont une coquille",
+                "emoji": "🐚",
+                "words": ["HUÎTRE", "ESCARGOT", "NOIX", "ŒUF"]
+            },
+            {
+                "name": "La tête, familièrement",
+                "emoji": "🧠",
+                "words": ["CAFETIÈRE", "CITRON", "CABOCHE", "CIBOULOT"]
+            },
+            {
+                "name": "Une lettre + un animal",
+                "emoji": "🐾",
+                "words": ["FOIE", "ACHAT", "BOURSE", "CRAIE"]
+            }
+        ]
     }
 ]
