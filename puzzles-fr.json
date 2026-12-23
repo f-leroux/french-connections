@@ -5,22 +5,42 @@
             {
                 "name": "Boissons chaudes",
                 "emoji": "☕",
-                "words": ["CAFÉ", "TISANE", "CHOCOLAT", "GROG"]
+                "words": [
+                    "CAFÉ",
+                    "TISANE",
+                    "CHOCOLAT",
+                    "GROG"
+                ]
             },
             {
                 "name": "Pièces d'échecs",
                 "emoji": "♟️",
-                "words": ["TOUR", "CAVALIER", "ROI", "DAME"]
+                "words": [
+                    "TOUR",
+                    "CAVALIER",
+                    "ROI",
+                    "DAME"
+                ]
             },
             {
                 "name": "Oiseaux",
                 "emoji": "🐦",
-                "words": ["MERLE", "PIE", "MÉSANGE", "FOU"]
+                "words": [
+                    "MERLE",
+                    "PIE",
+                    "MÉSANGE",
+                    "FOU"
+                ]
             },
             {
                 "name": "Se prononcent comme une lettre",
                 "emoji": "🔤",
-                "words": ["GEAI", "THÉ", "DÉ", "PAIX"]
+                "words": [
+                    "GEAI",
+                    "THÉ",
+                    "DÉ",
+                    "PAIX"
+                ]
             }
         ]
     },
@@ -30,22 +50,42 @@
             {
                 "name": "Parties d'une église",
                 "emoji": "⛪",
-                "words": ["NEF", "CHŒUR", "CRYPTE", "CLOCHER"]
+                "words": [
+                    "NEF",
+                    "CHŒUR",
+                    "CRYPTE",
+                    "CLOCHER"
+                ]
             },
             {
                 "name": "Signes diacritiques",
                 "emoji": "🖋️",
-                "words": ["CÉDILLE", "TRÉMA", "TILDE", "CIRCONFLEXE"]
+                "words": [
+                    "CÉDILLE",
+                    "TRÉMA",
+                    "TILDE",
+                    "CIRCONFLEXE"
+                ]
             },
             {
                 "name": "Alliages",
                 "emoji": "🔩",
-                "words": ["ACIER", "LAITON", "FONTE", "AMALGAME"]
+                "words": [
+                    "ACIER",
+                    "LAITON",
+                    "FONTE",
+                    "AMALGAME"
+                ]
             },
             {
                 "name": "Cachent un nombre",
                 "emoji": "🔢",
-                "words": ["BRONZE", "ACCENT", "TRANSEPT", "FAMILLE"]
+                "words": [
+                    "BRONZE",
+                    "ACCENT",
+                    "TRANSEPT",
+                    "FAMILLE"
+                ]
             }
         ]
     },
@@ -55,22 +95,42 @@
             {
                 "name": "Fruits",
                 "emoji": "🥝",
-                "words": ["KIWI", "FIGUE", "MANGUE", "FRAMBOISE"]
+                "words": [
+                    "KIWI",
+                    "FIGUE",
+                    "MANGUE",
+                    "FRAMBOISE"
+                ]
             },
             {
                 "name": "Nuances de rouge",
                 "emoji": "🎨",
-                "words": ["CARMIN", "GRENAT", "VERMILLON", "BORDEAUX"]
+                "words": [
+                    "CARMIN",
+                    "GRENAT",
+                    "VERMILLON",
+                    "BORDEAUX"
+                ]
             },
             {
                 "name": "Vins français",
                 "emoji": "🍷",
-                "words": ["CHABLIS", "SANCERRE", "MARGAUX", "POMEROL"]
+                "words": [
+                    "CHABLIS",
+                    "SANCERRE",
+                    "MARGAUX",
+                    "POMEROL"
+                ]
             },
             {
                 "name": "___ de terre",
                 "emoji": "🌍",
-                "words": ["POMME", "VER", "MOTTE", "TREMBLEMENT"]
+                "words": [
+                    "POMME",
+                    "VER",
+                    "MOTTE",
+                    "TREMBLEMENT"
+                ]
             }
         ]
     },
@@ -80,22 +140,42 @@
             {
                 "name": "Condiments",
                 "emoji": "🥫",
-                "words": ["MOUTARDE", "KETCHUP", "MAYONNAISE", "CORNICHON"]
+                "words": [
+                    "MOUTARDE",
+                    "KETCHUP",
+                    "MAYONNAISE",
+                    "CORNICHON"
+                ]
             },
             {
                 "name": "Instruments d'optique",
                 "emoji": "🔬",
-                "words": ["MICROSCOPE", "JUMELLES", "PÉRISCOPE", "LOUPE"]
+                "words": [
+                    "MICROSCOPE",
+                    "JUMELLES",
+                    "PÉRISCOPE",
+                    "LOUPE"
+                ]
             },
             {
                 "name": "Éléments d'architecture",
                 "emoji": "🏛️",
-                "words": ["FRONTON", "PILASTRE", "CORNICHE", "CARIATIDE"]
+                "words": [
+                    "FRONTON",
+                    "PILASTRE",
+                    "CORNICHE",
+                    "CARIATIDE"
+                ]
             },
             {
                 "name": "Anagrammes d'animaux",
                 "emoji": "🐾",
-                "words": ["NICHE", "SIGNE", "MALICE", "CÂPRE"]
+                "words": [
+                    "NICHE",
+                    "SIGNE",
+                    "MALICE",
+                    "CÂPRE"
+                ]
             }
         ]
     },
@@ -105,22 +185,42 @@
             {
                 "name": "Sources de lumière",
                 "emoji": "🕯️",
-                "words": ["BOUGIE", "LANTERNE", "TORCHE", "CHANDELLE"]
+                "words": [
+                    "BOUGIE",
+                    "LANTERNE",
+                    "TORCHE",
+                    "CHANDELLE"
+                ]
             },
             {
                 "name": "Anciennes monnaies",
                 "emoji": "🪙",
-                "words": ["SOU", "DENIER", "LIARD", "ÉCU"]
+                "words": [
+                    "SOU",
+                    "DENIER",
+                    "LIARD",
+                    "ÉCU"
+                ]
             },
             {
                 "name": "Couleurs en héraldique",
                 "emoji": "🛡️",
-                "words": ["GUEULES", "SINOPLE", "SABLE", "AZUR"]
+                "words": [
+                    "GUEULES",
+                    "SINOPLE",
+                    "SABLE",
+                    "AZUR"
+                ]
             },
             {
                 "name": "___ de poche",
                 "emoji": "👖",
-                "words": ["ARGENT", "LAMPE", "LIVRE", "COUTEAU"]
+                "words": [
+                    "ARGENT",
+                    "LAMPE",
+                    "LIVRE",
+                    "COUTEAU"
+                ]
             }
         ]
     },
@@ -130,22 +230,42 @@
             {
                 "name": "Sports aquatiques",
                 "emoji": "🏄",
-                "words": ["AVIRON", "VOILE", "SURF", "PLONGÉE"]
+                "words": [
+                    "AVIRON",
+                    "VOILE",
+                    "SURF",
+                    "PLONGÉE"
+                ]
             },
             {
                 "name": "Instruments de navigation",
                 "emoji": "🧭",
-                "words": ["BOUSSOLE", "SEXTANT", "ASTROLABE", "SONAR"]
+                "words": [
+                    "BOUSSOLE",
+                    "SEXTANT",
+                    "ASTROLABE",
+                    "SONAR"
+                ]
             },
             {
                 "name": "Voiles d'un bateau",
                 "emoji": "⛵",
-                "words": ["FOC", "GÉNOIS", "SPI", "MISAINE"]
+                "words": [
+                    "FOC",
+                    "GÉNOIS",
+                    "SPI",
+                    "MISAINE"
+                ]
             },
             {
                 "name": "Palindromes",
                 "emoji": "🔁",
-                "words": ["KAYAK", "RADAR", "RESSASSER", "ÉTÉ"]
+                "words": [
+                    "KAYAK",
+                    "RADAR",
+                    "RESSASSER",
+                    "ÉTÉ"
+                ]
             }
         ]
     },
@@ -155,22 +275,42 @@
             {
                 "name": "Fromages",
                 "emoji": "🧀",
-                "words": ["CAMEMBERT", "BRIE", "COMTÉ", "MUNSTER"]
+                "words": [
+                    "CAMEMBERT",
+                    "BRIE",
+                    "COMTÉ",
+                    "MUNSTER"
+                ]
             },
             {
                 "name": "Jeux de cartes",
                 "emoji": "🃏",
-                "words": ["BELOTE", "TAROT", "RAMI", "BRIDGE"]
+                "words": [
+                    "BELOTE",
+                    "TAROT",
+                    "RAMI",
+                    "BRIDGE"
+                ]
             },
             {
                 "name": "Cités de la Grèce antique",
                 "emoji": "🏛️",
-                "words": ["SPARTE", "ATHÈNES", "CORINTHE", "THÈBES"]
+                "words": [
+                    "SPARTE",
+                    "ATHÈNES",
+                    "CORINTHE",
+                    "THÈBES"
+                ]
             },
             {
                 "name": "Cheval de ___",
                 "emoji": "🐴",
-                "words": ["TROIE", "BATAILLE", "FRISE", "TRAIT"]
+                "words": [
+                    "TROIE",
+                    "BATAILLE",
+                    "FRISE",
+                    "TRAIT"
+                ]
             }
         ]
     },
@@ -180,22 +320,42 @@
             {
                 "name": "Membres du clergé",
                 "emoji": "🙏",
-                "words": ["CURÉ", "ÉVÊQUE", "CARDINAL", "ABBÉ"]
+                "words": [
+                    "CURÉ",
+                    "ÉVÊQUE",
+                    "CARDINAL",
+                    "ABBÉ"
+                ]
             },
             {
                 "name": "Outils agricoles",
                 "emoji": "🚜",
-                "words": ["CHARRUE", "HERSE", "FAUX", "FOURCHE"]
+                "words": [
+                    "CHARRUE",
+                    "HERSE",
+                    "FAUX",
+                    "FOURCHE"
+                ]
             },
             {
                 "name": "Vertus cardinales",
                 "emoji": "⚖️",
-                "words": ["PRUDENCE", "JUSTICE", "FORCE", "TEMPÉRANCE"]
+                "words": [
+                    "PRUDENCE",
+                    "JUSTICE",
+                    "FORCE",
+                    "TEMPÉRANCE"
+                ]
             },
             {
                 "name": "Homophones de parties du corps",
                 "emoji": "👂",
-                "words": ["COUP", "FOI", "JOUG", "SAINT"]
+                "words": [
+                    "COUP",
+                    "FOI",
+                    "JOUG",
+                    "SAINT"
+                ]
             }
         ]
     },
@@ -205,22 +365,42 @@
             {
                 "name": "Planètes",
                 "emoji": "🪐",
-                "words": ["TERRE", "URANUS", "SATURNE", "NEPTUNE"]
+                "words": [
+                    "TERRE",
+                    "URANUS",
+                    "SATURNE",
+                    "NEPTUNE"
+                ]
             },
             {
                 "name": "Signes du zodiaque",
                 "emoji": "♈",
-                "words": ["BÉLIER", "TAUREAU", "BALANCE", "SCORPION"]
+                "words": [
+                    "BÉLIER",
+                    "TAUREAU",
+                    "BALANCE",
+                    "SCORPION"
+                ]
             },
             {
                 "name": "Divinités romaines",
                 "emoji": "🏛️",
-                "words": ["JUNON", "MINERVE", "VULCAIN", "DIANE"]
+                "words": [
+                    "JUNON",
+                    "MINERVE",
+                    "VULCAIN",
+                    "DIANE"
+                ]
             },
             {
                 "name": "Ont donné leur nom à un jour de la semaine",
                 "emoji": "📅",
-                "words": ["LUNE", "MARS", "JUPITER", "VÉNUS"]
+                "words": [
+                    "LUNE",
+                    "MARS",
+                    "JUPITER",
+                    "VÉNUS"
+                ]
             }
         ]
     },
@@ -230,22 +410,42 @@
             {
                 "name": "Instruments à cordes",
                 "emoji": "🎻",
-                "words": ["VIOLON", "HARPE", "GUITARE", "CONTREBASSE"]
+                "words": [
+                    "VIOLON",
+                    "HARPE",
+                    "GUITARE",
+                    "CONTREBASSE"
+                ]
             },
             {
                 "name": "Danses",
                 "emoji": "💃",
-                "words": ["VALSE", "TANGO", "POLKA", "BOLÉRO"]
+                "words": [
+                    "VALSE",
+                    "TANGO",
+                    "POLKA",
+                    "BOLÉRO"
+                ]
             },
             {
                 "name": "Compositeurs français",
                 "emoji": "🎼",
-                "words": ["RAVEL", "BIZET", "DEBUSSY", "BERLIOZ"]
+                "words": [
+                    "RAVEL",
+                    "BIZET",
+                    "DEBUSSY",
+                    "BERLIOZ"
+                ]
             },
             {
                 "name": "Commencent par une note de musique",
                 "emoji": "🎵",
-                "words": ["SITAR", "LAMBADA", "FAURÉ", "DOMINO"]
+                "words": [
+                    "SITAR",
+                    "LAMBADA",
+                    "FAURÉ",
+                    "DOMINO"
+                ]
             }
         ]
     },
@@ -255,22 +455,42 @@
             {
                 "name": "Légumes",
                 "emoji": "🥬",
-                "words": ["POIREAU", "NAVET", "ÉPINARD", "CITROUILLE"]
+                "words": [
+                    "POIREAU",
+                    "NAVET",
+                    "ÉPINARD",
+                    "CITROUILLE"
+                ]
             },
             {
                 "name": "Ustensiles de cuisine",
                 "emoji": "🍳",
-                "words": ["LOUCHE", "FOUET", "PASSOIRE", "MANDOLINE"]
+                "words": [
+                    "LOUCHE",
+                    "FOUET",
+                    "PASSOIRE",
+                    "MANDOLINE"
+                ]
             },
             {
                 "name": "Personnages de Perrault",
                 "emoji": "📖",
-                "words": ["CENDRILLON", "POUCET", "RIQUET", "BARBE-BLEUE"]
+                "words": [
+                    "CENDRILLON",
+                    "POUCET",
+                    "RIQUET",
+                    "BARBE-BLEUE"
+                ]
             },
             {
                 "name": "___ de mer",
                 "emoji": "🌊",
-                "words": ["ÉTOILE", "LOUP", "MAL", "BRAS"]
+                "words": [
+                    "ÉTOILE",
+                    "LOUP",
+                    "MAL",
+                    "BRAS"
+                ]
             }
         ]
     },
@@ -280,22 +500,42 @@
             {
                 "name": "Animaux de la ferme",
                 "emoji": "🐄",
-                "words": ["VACHE", "COCHON", "CHÈVRE", "MOUTON"]
+                "words": [
+                    "VACHE",
+                    "COCHON",
+                    "CHÈVRE",
+                    "MOUTON"
+                ]
             },
             {
                 "name": "Policiers, familièrement",
                 "emoji": "👮",
-                "words": ["FLIC", "POULET", "CONDÉ", "KEUF"]
+                "words": [
+                    "FLIC",
+                    "POULET",
+                    "CONDÉ",
+                    "KEUF"
+                ]
             },
             {
                 "name": "Dynasties royales françaises",
                 "emoji": "👑",
-                "words": ["CAPÉTIENS", "CAROLINGIENS", "VALOIS", "BOURBONS"]
+                "words": [
+                    "CAPÉTIENS",
+                    "CAROLINGIENS",
+                    "VALOIS",
+                    "BOURBONS"
+                ]
             },
             {
                 "name": "Mots en verlan",
                 "emoji": "🔄",
-                "words": ["OUF", "CHELOU", "RELOU", "ZARBI"]
+                "words": [
+                    "OUF",
+                    "CHELOU",
+                    "RELOU",
+                    "ZARBI"
+                ]
             }
         ]
     },
@@ -305,22 +545,42 @@
             {
                 "name": "Matériel du peintre",
                 "emoji": "🎨",
-                "words": ["PALETTE", "CHEVALET", "TOILE", "GOUACHE"]
+                "words": [
+                    "PALETTE",
+                    "CHEVALET",
+                    "TOILE",
+                    "GOUACHE"
+                ]
             },
             {
                 "name": "Vents",
                 "emoji": "🌬️",
-                "words": ["MISTRAL", "SIROCCO", "TRAMONTANE", "ZÉPHYR"]
+                "words": [
+                    "MISTRAL",
+                    "SIROCCO",
+                    "TRAMONTANE",
+                    "ZÉPHYR"
+                ]
             },
             {
                 "name": "Peintres impressionnistes",
                 "emoji": "🖼️",
-                "words": ["MONET", "DEGAS", "RENOIR", "SISLEY"]
+                "words": [
+                    "MONET",
+                    "DEGAS",
+                    "RENOIR",
+                    "SISLEY"
+                ]
             },
             {
                 "name": "Cachent un arbre",
                 "emoji": "🌳",
-                "words": ["PINCEAU", "MISÉRABLE", "ÉNORME", "CALIFE"]
+                "words": [
+                    "PINCEAU",
+                    "MISÉRABLE",
+                    "ÉNORME",
+                    "CALIFE"
+                ]
             }
         ]
     },
@@ -330,22 +590,42 @@
             {
                 "name": "Céréales",
                 "emoji": "🌾",
-                "words": ["BLÉ", "ORGE", "SEIGLE", "AVOINE"]
+                "words": [
+                    "BLÉ",
+                    "ORGE",
+                    "SEIGLE",
+                    "AVOINE"
+                ]
             },
             {
                 "name": "Liquides corporels",
                 "emoji": "💧",
-                "words": ["SALIVE", "SUEUR", "BILE", "LYMPHE"]
+                "words": [
+                    "SALIVE",
+                    "SUEUR",
+                    "BILE",
+                    "LYMPHE"
+                ]
             },
             {
                 "name": "Boissons fermentées",
                 "emoji": "🍺",
-                "words": ["CIDRE", "HYDROMEL", "KÉFIR", "POIRÉ"]
+                "words": [
+                    "CIDRE",
+                    "HYDROMEL",
+                    "KÉFIR",
+                    "POIRÉ"
+                ]
             },
             {
                 "name": "Homophones de nombres",
                 "emoji": "🔢",
-                "words": ["SANG", "VIN", "SÈTE", "MIL"]
+                "words": [
+                    "SANG",
+                    "VIN",
+                    "SÈTE",
+                    "MIL"
+                ]
             }
         ]
     },
@@ -355,22 +635,42 @@
             {
                 "name": "Repas",
                 "emoji": "🍽️",
-                "words": ["DÉJEUNER", "DÎNER", "GOÛTER", "SOUPER"]
+                "words": [
+                    "DÉJEUNER",
+                    "DÎNER",
+                    "GOÛTER",
+                    "SOUPER"
+                ]
             },
             {
                 "name": "Fermetures de vêtements",
                 "emoji": "🧥",
-                "words": ["BOUTON", "PRESSION", "AGRAFE", "ZIP"]
+                "words": [
+                    "BOUTON",
+                    "PRESSION",
+                    "AGRAFE",
+                    "ZIP"
+                ]
             },
             {
                 "name": "Québécismes",
                 "emoji": "🍁",
-                "words": ["TUQUE", "MAGASINER", "PANTOUTE", "CHUM"]
+                "words": [
+                    "TUQUE",
+                    "MAGASINER",
+                    "PANTOUTE",
+                    "CHUM"
+                ]
             },
             {
                 "name": "Mots-valises",
                 "emoji": "🧳",
-                "words": ["FRANGLAIS", "BRUNCH", "VELCRO", "COURRIEL"]
+                "words": [
+                    "FRANGLAIS",
+                    "BRUNCH",
+                    "VELCRO",
+                    "COURRIEL"
+                ]
             }
         ]
     },
@@ -380,22 +680,42 @@
             {
                 "name": "Fleurs",
                 "emoji": "🌷",
-                "words": ["TULIPE", "MUGUET", "PIVOINE", "JONQUILLE"]
+                "words": [
+                    "TULIPE",
+                    "MUGUET",
+                    "PIVOINE",
+                    "JONQUILLE"
+                ]
             },
             {
                 "name": "Phénomènes météo",
                 "emoji": "⛈️",
-                "words": ["ORAGE", "GRÊLE", "BROUILLARD", "VERGLAS"]
+                "words": [
+                    "ORAGE",
+                    "GRÊLE",
+                    "BROUILLARD",
+                    "VERGLAS"
+                ]
             },
             {
                 "name": "Pâtisseries",
                 "emoji": "🧁",
-                "words": ["ÉCLAIR", "MADELEINE", "RELIGIEUSE", "FINANCIER"]
+                "words": [
+                    "ÉCLAIR",
+                    "MADELEINE",
+                    "RELIGIEUSE",
+                    "FINANCIER"
+                ]
             },
             {
                 "name": "Commencent par un animal",
                 "emoji": "🐓",
-                "words": ["COQUELICOT", "CERFEUIL", "RATATOUILLE", "CHIENDENT"]
+                "words": [
+                    "COQUELICOT",
+                    "CERFEUIL",
+                    "RATATOUILLE",
+                    "CHIENDENT"
+                ]
             }
         ]
     },
@@ -405,22 +725,42 @@
             {
                 "name": "Vêtements",
                 "emoji": "👕",
-                "words": ["PULL", "JUPE", "GILET", "BLOUSON"]
+                "words": [
+                    "PULL",
+                    "JUPE",
+                    "GILET",
+                    "BLOUSON"
+                ]
             },
             {
                 "name": "Fournitures scolaires",
                 "emoji": "✏️",
-                "words": ["CAHIER", "GOMME", "RÈGLE", "TROUSSE"]
+                "words": [
+                    "CAHIER",
+                    "GOMME",
+                    "RÈGLE",
+                    "TROUSSE"
+                ]
             },
             {
                 "name": "Vocabulaire du vote",
                 "emoji": "🗳️",
-                "words": ["URNE", "ISOLOIR", "PROCURATION", "ÉMARGEMENT"]
+                "words": [
+                    "URNE",
+                    "ISOLOIR",
+                    "PROCURATION",
+                    "ÉMARGEMENT"
+                ]
             },
             {
                 "name": "Précédés de « porte »",
                 "emoji": "🚪",
-                "words": ["MANTEAU", "FEUILLE", "VOIX", "PAROLE"]
+                "words": [
+                    "MANTEAU",
+                    "FEUILLE",
+                    "VOIX",
+                    "PAROLE"
+                ]
             }
         ]
     },
@@ -430,22 +770,42 @@
             {
                 "name": "Insectes",
                 "emoji": "🐝",
-                "words": ["ABEILLE", "LIBELLULE", "CRIQUET", "SAUTERELLE"]
+                "words": [
+                    "ABEILLE",
+                    "LIBELLULE",
+                    "CRIQUET",
+                    "SAUTERELLE"
+                ]
             },
             {
                 "name": "Parties d'une voiture",
                 "emoji": "🚗",
-                "words": ["VOLANT", "CAPOT", "COFFRE", "PORTIÈRE"]
+                "words": [
+                    "VOLANT",
+                    "CAPOT",
+                    "COFFRE",
+                    "PORTIÈRE"
+                ]
             },
             {
                 "name": "Animaux des fables de La Fontaine",
                 "emoji": "🦊",
-                "words": ["CIGALE", "CORBEAU", "LIÈVRE", "TORTUE"]
+                "words": [
+                    "CIGALE",
+                    "CORBEAU",
+                    "LIÈVRE",
+                    "TORTUE"
+                ]
             },
             {
                 "name": "Bateau-___",
                 "emoji": "⛴️",
-                "words": ["MOUCHE", "PHARE", "ÉCOLE", "LAVOIR"]
+                "words": [
+                    "MOUCHE",
+                    "PHARE",
+                    "ÉCOLE",
+                    "LAVOIR"
+                ]
             }
         ]
     },
@@ -455,22 +815,42 @@
             {
                 "name": "Parties du corps",
                 "emoji": "🦵",
-                "words": ["NUQUE", "MOLLET", "ORTEIL", "CHEVILLE"]
+                "words": [
+                    "NUQUE",
+                    "MOLLET",
+                    "ORTEIL",
+                    "CHEVILLE"
+                ]
             },
             {
                 "name": "Accessoires de ménage",
                 "emoji": "🧹",
-                "words": ["BALAI", "ÉPONGE", "PLUMEAU", "SERPILLIÈRE"]
+                "words": [
+                    "BALAI",
+                    "ÉPONGE",
+                    "PLUMEAU",
+                    "SERPILLIÈRE"
+                ]
             },
             {
                 "name": "Coups de boxe",
                 "emoji": "🥊",
-                "words": ["CROCHET", "UPPERCUT", "DIRECT", "JAB"]
+                "words": [
+                    "CROCHET",
+                    "UPPERCUT",
+                    "DIRECT",
+                    "JAB"
+                ]
             },
             {
                 "name": "Coup de ___",
                 "emoji": "💥",
-                "words": ["FOUDRE", "SOLEIL", "POING", "THÉÂTRE"]
+                "words": [
+                    "FOUDRE",
+                    "SOLEIL",
+                    "POING",
+                    "THÉÂTRE"
+                ]
             }
         ]
     },
@@ -480,22 +860,42 @@
             {
                 "name": "Poissons",
                 "emoji": "🐟",
-                "words": ["SOLE", "TURBOT", "MERLAN", "BAR"]
+                "words": [
+                    "SOLE",
+                    "TURBOT",
+                    "MERLAN",
+                    "BAR"
+                ]
             },
             {
                 "name": "Unités militaires",
                 "emoji": "🎖️",
-                "words": ["RÉGIMENT", "BATAILLON", "ESCOUADE", "COMPAGNIE"]
+                "words": [
+                    "RÉGIMENT",
+                    "BATAILLON",
+                    "ESCOUADE",
+                    "COMPAGNIE"
+                ]
             },
             {
                 "name": "Cépages",
                 "emoji": "🍇",
-                "words": ["MERLOT", "SYRAH", "GAMAY", "CHARDONNAY"]
+                "words": [
+                    "MERLOT",
+                    "SYRAH",
+                    "GAMAY",
+                    "CHARDONNAY"
+                ]
             },
             {
                 "name": "Cachent une capitale",
                 "emoji": "🗺️",
-                "words": ["LIMANDE", "CABERNET", "BRIGADE", "PROMENADE"]
+                "words": [
+                    "LIMANDE",
+                    "CABERNET",
+                    "BRIGADE",
+                    "PROMENADE"
+                ]
             }
         ]
     },
@@ -505,22 +905,42 @@
             {
                 "name": "Meubles",
                 "emoji": "🪑",
-                "words": ["ARMOIRE", "COMMODE", "BUFFET", "SECRÉTAIRE"]
+                "words": [
+                    "ARMOIRE",
+                    "COMMODE",
+                    "BUFFET",
+                    "SECRÉTAIRE"
+                ]
             },
             {
                 "name": "Instruments à vent",
                 "emoji": "🎺",
-                "words": ["FLÛTE", "HAUTBOIS", "BASSON", "CLAIRON"]
+                "words": [
+                    "FLÛTE",
+                    "HAUTBOIS",
+                    "BASSON",
+                    "CLAIRON"
+                ]
             },
             {
                 "name": "Personnages de Molière",
                 "emoji": "🎭",
-                "words": ["HARPAGON", "TARTUFFE", "ALCESTE", "SGANARELLE"]
+                "words": [
+                    "HARPAGON",
+                    "TARTUFFE",
+                    "ALCESTE",
+                    "SGANARELLE"
+                ]
             },
             {
                 "name": "___ de chambre",
                 "emoji": "🛏️",
-                "words": ["MUSIQUE", "ROBE", "POT", "VALET"]
+                "words": [
+                    "MUSIQUE",
+                    "ROBE",
+                    "POT",
+                    "VALET"
+                ]
             }
         ]
     },
@@ -531,22 +951,42 @@
             {
                 "name": "Qu'on apporte à la plage",
                 "emoji": "🏖️",
-                "words": ["CRÈME", "PELLE", "SERVIETTE", "BRUMISATEUR"]
+                "words": [
+                    "CRÈME",
+                    "PELLE",
+                    "SERVIETTE",
+                    "BRUMISATEUR"
+                ]
             },
             {
                 "name": "Symptômes",
                 "emoji": "🤒",
-                "words": ["NAUSÉE", "DOULEUR", "FRISSON", "TOUX"]
+                "words": [
+                    "NAUSÉE",
+                    "DOULEUR",
+                    "FRISSON",
+                    "TOUX"
+                ]
             },
             {
                 "name": "Qu'on entend pendant un match de foot",
                 "emoji": "⚽",
-                "words": ["HORS-JEU", "PRESSING", "TRIPLÉ", "BALLON"]
+                "words": [
+                    "HORS-JEU",
+                    "PRESSING",
+                    "TRIPLÉ",
+                    "BALLON"
+                ]
             },
             {
                 "name": "___ jaune",
                 "emoji": "💛",
-                "words": ["CARTON", "GILET", "FIÈVRE", "MAILLOT"]
+                "words": [
+                    "CARTON",
+                    "GILET",
+                    "FIÈVRE",
+                    "MAILLOT"
+                ]
             }
         ]
     },
@@ -556,22 +996,42 @@
             {
                 "name": "Matériel de couture",
                 "emoji": "🧵",
-                "words": ["AIGUILLE", "ÉPINGLE", "BOBINE", "CISEAUX"]
+                "words": [
+                    "AIGUILLE",
+                    "ÉPINGLE",
+                    "BOBINE",
+                    "CISEAUX"
+                ]
             },
             {
                 "name": "Au théâtre",
                 "emoji": "🎭",
-                "words": ["SCÈNE", "COULISSES", "LOGE", "RAMPE"]
+                "words": [
+                    "SCÈNE",
+                    "COULISSES",
+                    "LOGE",
+                    "RAMPE"
+                ]
             },
             {
                 "name": "Anciennes unités de longueur",
                 "emoji": "📏",
-                "words": ["TOISE", "AUNE", "POUCE", "LIEUE"]
+                "words": [
+                    "TOISE",
+                    "AUNE",
+                    "POUCE",
+                    "LIEUE"
+                ]
             },
             {
                 "name": "___ de fer",
                 "emoji": "⛓️",
-                "words": ["CHEMIN", "BRAS", "RIDEAU", "FIL"]
+                "words": [
+                    "CHEMIN",
+                    "BRAS",
+                    "RIDEAU",
+                    "FIL"
+                ]
             }
         ]
     },
@@ -581,22 +1041,42 @@
             {
                 "name": "Vaisselle",
                 "emoji": "🍽️",
-                "words": ["BOL", "SALADIER", "CARAFE", "SOUPIÈRE"]
+                "words": [
+                    "BOL",
+                    "SALADIER",
+                    "CARAFE",
+                    "SOUPIÈRE"
+                ]
             },
             {
                 "name": "Brigade de cuisine",
                 "emoji": "👨‍🍳",
-                "words": ["COMMIS", "SAUCIER", "PÂTISSIER", "PLONGEUR"]
+                "words": [
+                    "COMMIS",
+                    "SAUCIER",
+                    "PÂTISSIER",
+                    "PLONGEUR"
+                ]
             },
             {
                 "name": "Jargon de la presse",
                 "emoji": "📰",
-                "words": ["MANCHETTE", "CHAPEAU", "BRÈVE", "ÉDITO"]
+                "words": [
+                    "MANCHETTE",
+                    "CHAPEAU",
+                    "BRÈVE",
+                    "ÉDITO"
+                ]
             },
             {
                 "name": "Précédés de « sous »",
                 "emoji": "⬇️",
-                "words": ["VERRE", "TITRE", "CHEF", "MARIN"]
+                "words": [
+                    "VERRE",
+                    "TITRE",
+                    "CHEF",
+                    "MARIN"
+                ]
             }
         ]
     },
@@ -606,22 +1086,42 @@
             {
                 "name": "Membres de la famille",
                 "emoji": "👪",
-                "words": ["ONCLE", "TANTE", "NEVEU", "COUSIN"]
+                "words": [
+                    "ONCLE",
+                    "TANTE",
+                    "NEVEU",
+                    "COUSIN"
+                ]
             },
             {
                 "name": "Reines de France",
                 "emoji": "👑",
-                "words": ["ANNE", "CATHERINE", "MARGUERITE", "BLANCHE"]
+                "words": [
+                    "ANNE",
+                    "CATHERINE",
+                    "MARGUERITE",
+                    "BLANCHE"
+                ]
             },
             {
                 "name": "Robes du cheval",
                 "emoji": "🐴",
-                "words": ["ALEZAN", "BAI", "ROUAN", "ISABELLE"]
+                "words": [
+                    "ALEZAN",
+                    "BAI",
+                    "ROUAN",
+                    "ISABELLE"
+                ]
             },
             {
                 "name": "Carte ___",
                 "emoji": "💳",
-                "words": ["VITALE", "POSTALE", "BLEUE", "MÈRE"]
+                "words": [
+                    "VITALE",
+                    "POSTALE",
+                    "BLEUE",
+                    "MÈRE"
+                ]
             }
         ]
     },
@@ -631,22 +1131,42 @@
             {
                 "name": "En montagne",
                 "emoji": "⛰️",
-                "words": ["PIC", "COL", "CRÊTE", "SOMMET"]
+                "words": [
+                    "PIC",
+                    "COL",
+                    "CRÊTE",
+                    "SOMMET"
+                ]
             },
             {
                 "name": "Enquête policière",
                 "emoji": "🔍",
-                "words": ["EMPREINTE", "ALIBI", "MOBILE", "TÉMOIN"]
+                "words": [
+                    "EMPREINTE",
+                    "ALIBI",
+                    "MOBILE",
+                    "TÉMOIN"
+                ]
             },
             {
                 "name": "Vocabulaire de la poésie",
                 "emoji": "📜",
-                "words": ["STROPHE", "QUATRAIN", "SONNET", "ALEXANDRIN"]
+                "words": [
+                    "STROPHE",
+                    "QUATRAIN",
+                    "SONNET",
+                    "ALEXANDRIN"
+                ]
             },
             {
                 "name": "Donnent un autre mot à l'envers",
                 "emoji": "🔄",
-                "words": ["NEZ", "TRACE", "ROC", "RIME"]
+                "words": [
+                    "NEZ",
+                    "TRACE",
+                    "ROC",
+                    "RIME"
+                ]
             }
         ]
     },
@@ -657,22 +1177,42 @@
             {
                 "name": "Parentes",
                 "emoji": "👩",
-                "words": ["MÈRE", "ÉPOUSE", "TANTE", "COUSINE"]
+                "words": [
+                    "MÈRE",
+                    "ÉPOUSE",
+                    "TANTE",
+                    "COUSINE"
+                ]
             },
             {
                 "name": "Signes astrologiques",
                 "emoji": "♈",
-                "words": ["BÉLIER", "LION", "TAUREAU", "SCORPION"]
+                "words": [
+                    "BÉLIER",
+                    "LION",
+                    "TAUREAU",
+                    "SCORPION"
+                ]
             },
             {
                 "name": "Mouchards",
                 "emoji": "🤫",
-                "words": ["BALANCE", "MOUCHE", "TAUPE", "CAFARD"]
+                "words": [
+                    "BALANCE",
+                    "MOUCHE",
+                    "TAUPE",
+                    "CAFARD"
+                ]
             },
             {
                 "name": "Mal de ___",
                 "emoji": "🤕",
-                "words": ["CHIEN", "MER", "PAYS", "CRÂNE"]
+                "words": [
+                    "CHIEN",
+                    "MER",
+                    "PAYS",
+                    "CRÂNE"
+                ]
             }
         ]
     },
@@ -683,22 +1223,42 @@
             {
                 "name": "Ivre",
                 "emoji": "🍷",
-                "words": ["ROND", "BOURRÉ", "GRIS", "PÉTÉ"]
+                "words": [
+                    "ROND",
+                    "BOURRÉ",
+                    "GRIS",
+                    "PÉTÉ"
+                ]
             },
             {
                 "name": "Véhicule en panne",
                 "emoji": "🚗",
-                "words": ["TRIANGLE", "GILET", "WARNINGS", "BAS-CÔTÉ"]
+                "words": [
+                    "TRIANGLE",
+                    "GILET",
+                    "WARNINGS",
+                    "BAS-CÔTÉ"
+                ]
             },
             {
                 "name": "___-gorge",
                 "emoji": "🐦",
-                "words": ["SOUTIEN", "ROUGE", "COUPE", "ARRIÈRE"]
+                "words": [
+                    "SOUTIEN",
+                    "ROUGE",
+                    "COUPE",
+                    "ARRIÈRE"
+                ]
             },
             {
                 "name": "Actrices césarisées",
                 "emoji": "🏆",
-                "words": ["CARRÉ", "BLANC", "ANÉMONE", "BOUQUET"]
+                "words": [
+                    "CARRÉ",
+                    "BLANC",
+                    "ANÉMONE",
+                    "BOUQUET"
+                ]
             }
         ]
     },
@@ -709,22 +1269,42 @@
             {
                 "name": "Salades classiques",
                 "emoji": "🥗",
-                "words": ["RIZ", "TABOULÉ", "NIÇOISE", "GRECQUE"]
+                "words": [
+                    "RIZ",
+                    "TABOULÉ",
+                    "NIÇOISE",
+                    "GRECQUE"
+                ]
             },
             {
                 "name": "Sur un toit",
                 "emoji": "🏠",
-                "words": ["ANTENNE", "FLÈCHE", "LUCARNE", "GIROUETTE"]
+                "words": [
+                    "ANTENNE",
+                    "FLÈCHE",
+                    "LUCARNE",
+                    "GIROUETTE"
+                ]
             },
             {
                 "name": "Quartiers de Paris",
                 "emoji": "🗼",
-                "words": ["CHAPELLE", "MARAIS", "ROQUETTE", "MADELEINE"]
+                "words": [
+                    "CHAPELLE",
+                    "MARAIS",
+                    "ROQUETTE",
+                    "MADELEINE"
+                ]
             },
             {
                 "name": "Changent de sens selon le genre",
                 "emoji": "🔀",
-                "words": ["MOULE", "TOUR", "VASE", "MOUSSE"]
+                "words": [
+                    "MOULE",
+                    "TOUR",
+                    "VASE",
+                    "MOUSSE"
+                ]
             }
         ]
     },
@@ -735,22 +1315,42 @@
             {
                 "name": "___-là",
                 "emoji": "👉",
-                "words": ["JUSQUE", "DE", "CELUI", "PAR"]
+                "words": [
+                    "JUSQUE",
+                    "DE",
+                    "CELUI",
+                    "PAR"
+                ]
             },
             {
                 "name": "Coiffures",
                 "emoji": "💇",
-                "words": ["MULET", "MINIVAGUE", "ZÉRO", "DÉGRADÉ"]
+                "words": [
+                    "MULET",
+                    "MINIVAGUE",
+                    "ZÉRO",
+                    "DÉGRADÉ"
+                ]
             },
             {
                 "name": "Sommets du massif du Mont-Blanc",
                 "emoji": "🏔️",
-                "words": ["TONDU", "BLANC", "MIDI", "VERTE"]
+                "words": [
+                    "TONDU",
+                    "BLANC",
+                    "MIDI",
+                    "VERTE"
+                ]
             },
             {
                 "name": "Mots d'origine celte",
                 "emoji": "🌳",
-                "words": ["ALOUETTE", "CHÊNE", "CERVOISE", "DRU"]
+                "words": [
+                    "ALOUETTE",
+                    "CHÊNE",
+                    "CERVOISE",
+                    "DRU"
+                ]
             }
         ]
     },
@@ -761,22 +1361,42 @@
             {
                 "name": "Coups de tennis",
                 "emoji": "🎾",
-                "words": ["AMORTI", "VOLÉE", "ACE", "CUILLÈRE"]
+                "words": [
+                    "AMORTI",
+                    "VOLÉE",
+                    "ACE",
+                    "CUILLÈRE"
+                ]
             },
             {
                 "name": "Mesures en cuisine",
                 "emoji": "🥣",
-                "words": ["TASSE", "BOL", "VERRE", "GRAMME"]
+                "words": [
+                    "TASSE",
+                    "BOL",
+                    "VERRE",
+                    "GRAMME"
+                ]
             },
             {
                 "name": "Homophones de VERT",
                 "emoji": "🗣️",
-                "words": ["VERS", "VERT", "VER", "VAIR"]
+                "words": [
+                    "VERS",
+                    "VERT",
+                    "VER",
+                    "VAIR"
+                ]
             },
             {
                 "name": "Cachent un cours d'eau",
                 "emoji": "🌊",
-                "words": ["ARDOISE", "GLOIRE", "ROCHER", "PAIN"]
+                "words": [
+                    "ARDOISE",
+                    "GLOIRE",
+                    "ROCHER",
+                    "PAIN"
+                ]
             }
         ]
     },
@@ -787,22 +1407,42 @@
             {
                 "name": "Chats",
                 "emoji": "🐈",
-                "words": ["NOIR", "SIAMOIS", "SPHYNX", "GOUTTIÈRE"]
+                "words": [
+                    "NOIR",
+                    "SIAMOIS",
+                    "SPHYNX",
+                    "GOUTTIÈRE"
+                ]
             },
             {
                 "name": "Jeux de cartes populaires",
                 "emoji": "🃏",
-                "words": ["POUILLEUX", "BARBU", "PRÉSIDENT", "BATAILLE"]
+                "words": [
+                    "POUILLEUX",
+                    "BARBU",
+                    "PRÉSIDENT",
+                    "BATAILLE"
+                ]
             },
             {
                 "name": "Groupes de rock traduits",
                 "emoji": "🎸",
-                "words": ["SCARABÉES", "PIERRE QUI ROULE", "POURPRE PROFOND", "REINE"]
+                "words": [
+                    "SCARABÉES",
+                    "PIERRE QUI ROULE",
+                    "POURPRE PROFOND",
+                    "REINE"
+                ]
             },
             {
                 "name": "Précédés de « CHA »",
                 "emoji": "🎩",
-                "words": ["PEAU", "PITRE", "PELLE", "LOUPE"]
+                "words": [
+                    "PEAU",
+                    "PITRE",
+                    "PELLE",
+                    "LOUPE"
+                ]
             }
         ]
     },
@@ -813,22 +1453,42 @@
             {
                 "name": "Œuvres de Victor Hugo",
                 "emoji": "📚",
-                "words": ["MISÉRABLES", "CONTEMPLATIONS", "ORIENTALES", "FEUILLES D’AUTOMNE"]
+                "words": [
+                    "MISÉRABLES",
+                    "CONTEMPLATIONS",
+                    "ORIENTALES",
+                    "FEUILLES D’AUTOMNE"
+                ]
             },
             {
                 "name": "Races de canards",
                 "emoji": "🦆",
-                "words": ["COLVERT", "MANDARIN", "PÉKIN", "COUREUR INDIEN"]
+                "words": [
+                    "COLVERT",
+                    "MANDARIN",
+                    "PÉKIN",
+                    "COUREUR INDIEN"
+                ]
             },
             {
                 "name": "Vocabulaire de la couture",
                 "emoji": "🧵",
-                "words": ["BIAIS", "CANETTE", "LAIZE", "BÂTIR"]
+                "words": [
+                    "BIAIS",
+                    "CANETTE",
+                    "LAIZE",
+                    "BÂTIR"
+                ]
             },
             {
                 "name": "Masculins au singulier, féminins au pluriel",
                 "emoji": "🔀",
-                "words": ["AMOURS", "PÂQUES", "DÉLICES", "ORGUES"]
+                "words": [
+                    "AMOURS",
+                    "PÂQUES",
+                    "DÉLICES",
+                    "ORGUES"
+                ]
             }
         ]
     },
@@ -839,22 +1499,42 @@
             {
                 "name": "Sous-fifres",
                 "emoji": "🙇",
-                "words": ["CANICHE", "SBIRE", "LARBIN", "SECOND COUTEAU"]
+                "words": [
+                    "CANICHE",
+                    "SBIRE",
+                    "LARBIN",
+                    "SECOND COUTEAU"
+                ]
             },
             {
                 "name": "Quatrième ___",
                 "emoji": "4️⃣",
-                "words": ["COUVERTURE", "DIMENSION", "POUVOIR", "VITESSE"]
+                "words": [
+                    "COUVERTURE",
+                    "DIMENSION",
+                    "POUVOIR",
+                    "VITESSE"
+                ]
             },
             {
                 "name": "Films avec Orson Welles",
                 "emoji": "🎬",
-                "words": ["LE PROCÈS", "MOBY DICK", "OTHELLO", "LE TROISIÈME HOMME"]
+                "words": [
+                    "LE PROCÈS",
+                    "MOBY DICK",
+                    "OTHELLO",
+                    "LE TROISIÈME HOMME"
+                ]
             },
             {
                 "name": "Capitales dissimulées",
                 "emoji": "🏛️",
-                "words": ["TCHÉCOSLOVAQUIE", "SYNDROME", "PÉKINOIS", "SALOMÉ"]
+                "words": [
+                    "TCHÉCOSLOVAQUIE",
+                    "SYNDROME",
+                    "PÉKINOIS",
+                    "SALOMÉ"
+                ]
             }
         ]
     },
@@ -865,22 +1545,42 @@
             {
                 "name": "Bande dessinée",
                 "emoji": "💬",
-                "words": ["ALBUM", "PLANCHE", "CASE", "BULLE"]
+                "words": [
+                    "ALBUM",
+                    "PLANCHE",
+                    "CASE",
+                    "BULLE"
+                ]
             },
             {
                 "name": "Aux échecs",
                 "emoji": "♟️",
-                "words": ["ARMAGEDDON", "ENFILADE", "FOURCHETTE", "OUVERTURE"]
+                "words": [
+                    "ARMAGEDDON",
+                    "ENFILADE",
+                    "FOURCHETTE",
+                    "OUVERTURE"
+                ]
             },
             {
                 "name": "Éléments d'une platine vinyle",
                 "emoji": "💿",
-                "words": ["PLATEAU", "CONTREPOIDS", "CELLULE", "DIAMANT"]
+                "words": [
+                    "PLATEAU",
+                    "CONTREPOIDS",
+                    "CELLULE",
+                    "DIAMANT"
+                ]
             },
             {
                 "name": "Homophones de villes françaises",
                 "emoji": "🏙️",
-                "words": ["LANCE", "QUAND", "VANNE", "SEPT"]
+                "words": [
+                    "LANCE",
+                    "QUAND",
+                    "VANNE",
+                    "SEPT"
+                ]
             }
         ]
     },
@@ -891,22 +1591,42 @@
             {
                 "name": "Accessoires de dandy",
                 "emoji": "🎩",
-                "words": ["CHAPEAU", "GANTS", "CANNE", "MONOCLE"]
+                "words": [
+                    "CHAPEAU",
+                    "GANTS",
+                    "CANNE",
+                    "MONOCLE"
+                ]
             },
             {
                 "name": "___ bleue",
                 "emoji": "💙",
-                "words": ["CARTE", "PILULE", "PEUR", "FLEUR"]
+                "words": [
+                    "CARTE",
+                    "PILULE",
+                    "PEUR",
+                    "FLEUR"
+                ]
             },
             {
                 "name": "Ce qu'on peut tirer",
                 "emoji": "🎯",
-                "words": ["LANGUE", "PORTRAIT", "CHASSE", "LEÇON"]
+                "words": [
+                    "LANGUE",
+                    "PORTRAIT",
+                    "CHASSE",
+                    "LEÇON"
+                ]
             },
             {
                 "name": "Pluriels étrangers devenus singuliers en français",
                 "emoji": "🌍",
-                "words": ["CHIPS", "GRAFFITI", "TACOS", "PANINI"]
+                "words": [
+                    "CHIPS",
+                    "GRAFFITI",
+                    "TACOS",
+                    "PANINI"
+                ]
             }
         ]
     },
@@ -917,22 +1637,42 @@
             {
                 "name": "Pas de ___",
                 "emoji": "👣",
-                "words": ["LOUP", "BOURRÉE", "VELOURS", "GÉANT"]
+                "words": [
+                    "LOUP",
+                    "BOURRÉE",
+                    "VELOURS",
+                    "GÉANT"
+                ]
             },
             {
                 "name": "Danse classique",
                 "emoji": "🩰",
-                "words": ["JETÉ", "CHASSÉ", "ARABESQUE", "DÉGAGÉ"]
+                "words": [
+                    "JETÉ",
+                    "CHASSÉ",
+                    "ARABESQUE",
+                    "DÉGAGÉ"
+                ]
             },
             {
                 "name": "Requin-___",
                 "emoji": "🦈",
-                "words": ["MARTEAU", "GUITARE", "LUTIN", "RENARD"]
+                "words": [
+                    "MARTEAU",
+                    "GUITARE",
+                    "LUTIN",
+                    "RENARD"
+                ]
             },
             {
                 "name": "Peintres français",
                 "emoji": "🎨",
-                "words": ["BOUDIN", "BONHEUR", "POUSSIN", "MERLE"]
+                "words": [
+                    "BOUDIN",
+                    "BONHEUR",
+                    "POUSSIN",
+                    "MERLE"
+                ]
             }
         ]
     },
@@ -943,22 +1683,42 @@
             {
                 "name": "Cocktails",
                 "emoji": "🍸",
-                "words": ["MANHATTAN", "AMERICANO", "CUBA LIBRE", "MIMOSA"]
+                "words": [
+                    "MANHATTAN",
+                    "AMERICANO",
+                    "CUBA LIBRE",
+                    "MIMOSA"
+                ]
             },
             {
                 "name": "Ça tourne mal : « ça (se)… »",
                 "emoji": "😬",
-                "words": ["CORSE", "COMPLIQUE", "GÂTE", "DÉGÉNÈRE"]
+                "words": [
+                    "CORSE",
+                    "COMPLIQUE",
+                    "GÂTE",
+                    "DÉGÉNÈRE"
+                ]
             },
             {
                 "name": "Points de tricot",
                 "emoji": "🧶",
-                "words": ["JERSEY", "MOUSSE", "CÔTES", "TORSADE"]
+                "words": [
+                    "JERSEY",
+                    "MOUSSE",
+                    "CÔTES",
+                    "TORSADE"
+                ]
             },
             {
                 "name": "Îles partagées entre deux États",
                 "emoji": "🏝️",
-                "words": ["IRLANDE", "CHYPRE", "HISPANIOLA", "TIMOR"]
+                "words": [
+                    "IRLANDE",
+                    "CHYPRE",
+                    "HISPANIOLA",
+                    "TIMOR"
+                ]
             }
         ]
     },
@@ -969,22 +1729,42 @@
             {
                 "name": "Furète",
                 "emoji": "🔍",
-                "words": ["CHERCHE", "FOUILLE", "EXPLORE", "ESPIONNE"]
+                "words": [
+                    "CHERCHE",
+                    "FOUILLE",
+                    "EXPLORE",
+                    "ESPIONNE"
+                ]
             },
             {
                 "name": "Vocabulaire des séries",
                 "emoji": "📺",
-                "words": ["ÉPISODE", "SAISON", "FICTION", "PERSONNAGES"]
+                "words": [
+                    "ÉPISODE",
+                    "SAISON",
+                    "FICTION",
+                    "PERSONNAGES"
+                ]
             },
             {
                 "name": "Mustélidés",
                 "emoji": "🦦",
-                "words": ["FOUINE", "GLOUTON", "BLAIREAU", "LOUTRE"]
+                "words": [
+                    "FOUINE",
+                    "GLOUTON",
+                    "BLAIREAU",
+                    "LOUTRE"
+                ]
             },
             {
                 "name": "Homophones de fleuves",
                 "emoji": "🌊",
-                "words": ["SCÈNE", "REIN", "LOIR", "HÉROS"]
+                "words": [
+                    "SCÈNE",
+                    "REIN",
+                    "LOIR",
+                    "HÉROS"
+                ]
             }
         ]
     },
@@ -995,22 +1775,42 @@
             {
                 "name": "Pain de…",
                 "emoji": "🍞",
-                "words": ["CAMPAGNE", "SUCRE", "VIANDE", "MIE"]
+                "words": [
+                    "CAMPAGNE",
+                    "SUCRE",
+                    "VIANDE",
+                    "MIE"
+                ]
             },
             {
                 "name": "Farines",
                 "emoji": "🌾",
-                "words": ["CHÂTAIGNE", "BLÉ", "ÉPEAUTRE", "MAÏS"]
+                "words": [
+                    "CHÂTAIGNE",
+                    "BLÉ",
+                    "ÉPEAUTRE",
+                    "MAÏS"
+                ]
             },
             {
                 "name": "Fermeture ___",
                 "emoji": "🔒",
-                "words": ["ÉCLAIR", "ANNUELLE", "ADMINISTRATIVE", "EXCEPTIONNELLE"]
+                "words": [
+                    "ÉCLAIR",
+                    "ANNUELLE",
+                    "ADMINISTRATIVE",
+                    "EXCEPTIONNELLE"
+                ]
             },
             {
                 "name": "Stations de métro parisiennes",
                 "emoji": "🚇",
-                "words": ["POISSONNIÈRE", "CHÂTEAU D’EAU", "MAISON BLANCHE", "PYRAMIDES"]
+                "words": [
+                    "POISSONNIÈRE",
+                    "CHÂTEAU D’EAU",
+                    "MAISON BLANCHE",
+                    "PYRAMIDES"
+                ]
             }
         ]
     },
@@ -1021,23 +1821,43 @@
             {
                 "name": "Éléments d'anatomie",
                 "emoji": "👂",
-                "words": ["BRAS", "NEZ", "OREILLE", "NOMBRIL"]
+                "words": [
+                    "BRAS",
+                    "NEZ",
+                    "OREILLE",
+                    "NOMBRIL"
+                ]
             },
             {
                 "name": "Lexique du rugby",
                 "emoji": "🏉",
-                "words": ["BALLON", "MÊLÉE", "ESSAI", "TOUCHE"]
+                "words": [
+                    "BALLON",
+                    "MÊLÉE",
+                    "ESSAI",
+                    "TOUCHE"
+                ]
             },
             {
                 "name": "Coup de ____",
                 "emoji": "⚡",
-                "words": ["FOUDRE", "POUCE", "CHAPEAU", "SANG"]
+                "words": [
+                    "FOUDRE",
+                    "POUCE",
+                    "CHAPEAU",
+                    "SANG"
+                ]
             },
             {
                 "name": "Palindromes",
                 "emoji": "↔️",
                 "allowRepeatName": true,
-                "words": ["ROTOR", "SAGAS", "SELLES", "SERRES"]
+                "words": [
+                    "ROTOR",
+                    "SAGAS",
+                    "SELLES",
+                    "SERRES"
+                ]
             }
         ]
     },
@@ -1048,22 +1868,42 @@
             {
                 "name": "Sac à …",
                 "emoji": "👜",
-                "words": ["PUCE", "VIANDE", "MAIN", "CROTTE"]
+                "words": [
+                    "PUCE",
+                    "VIANDE",
+                    "MAIN",
+                    "CROTTE"
+                ]
             },
             {
                 "name": "Anciens magasins",
                 "emoji": "🛒",
-                "words": ["MAMMOUTH", "TATI", "CHAMPION", "RADAR"]
+                "words": [
+                    "MAMMOUTH",
+                    "TATI",
+                    "CHAMPION",
+                    "RADAR"
+                ]
             },
             {
                 "name": "Types de sièges",
                 "emoji": "🪑",
-                "words": ["BERGÈRE", "CONFIDENT", "CRAPAUD", "INDISCRET"]
+                "words": [
+                    "BERGÈRE",
+                    "CONFIDENT",
+                    "CRAPAUD",
+                    "INDISCRET"
+                ]
             },
             {
                 "name": "Nombre caché",
                 "emoji": "🔢",
-                "words": ["BRUN", "BRONZE", "CAMOMILLE", "INDÉCENT"]
+                "words": [
+                    "BRUN",
+                    "BRONZE",
+                    "CAMOMILLE",
+                    "INDÉCENT"
+                ]
             }
         ]
     },
@@ -1074,22 +1914,42 @@
             {
                 "name": "Personnes instruites",
                 "emoji": "🎓",
-                "words": ["MANDARIN", "LETTRÉ", "SAGE", "ÉRUDIT"]
+                "words": [
+                    "MANDARIN",
+                    "LETTRÉ",
+                    "SAGE",
+                    "ÉRUDIT"
+                ]
             },
             {
                 "name": "Se lisent dans les deux sens",
                 "emoji": "🔁",
-                "words": ["KAYAK", "SAS", "NON", "ELLE"]
+                "words": [
+                    "KAYAK",
+                    "SAS",
+                    "NON",
+                    "ELLE"
+                ]
             },
             {
                 "name": "Pour avancer dans l’eau",
                 "emoji": "🌊",
-                "words": ["RAME", "HÉLICE", "NAGEOIRE", "PALME"]
+                "words": [
+                    "RAME",
+                    "HÉLICE",
+                    "NAGEOIRE",
+                    "PALME"
+                ]
             },
             {
                 "name": "Ont un verlan courant",
                 "emoji": "🔄",
-                "words": ["LOURD", "FEMME", "LOUCHE", "FOU"]
+                "words": [
+                    "LOURD",
+                    "FEMME",
+                    "LOUCHE",
+                    "FOU"
+                ]
             }
         ]
     },
@@ -1100,22 +1960,42 @@
             {
                 "name": "Pays bordés par la Méditerranée",
                 "emoji": "🌊",
-                "words": ["FRANCE", "ITALIE", "ESPAGNE", "MONACO"]
+                "words": [
+                    "FRANCE",
+                    "ITALIE",
+                    "ESPAGNE",
+                    "MONACO"
+                ]
             },
             {
                 "name": "Pays nommés d'après une personne",
                 "emoji": "👤",
-                "words": ["ARABIE SAOUDITE", "COLOMBIE", "PHILIPPINES", "BOLIVIE"]
+                "words": [
+                    "ARABIE SAOUDITE",
+                    "COLOMBIE",
+                    "PHILIPPINES",
+                    "BOLIVIE"
+                ]
             },
             {
                 "name": "Pays frontaliers de la France",
                 "emoji": "🛂",
-                "words": ["LUXEMBOURG", "PAYS-BAS", "BRÉSIL", "BELGIQUE"]
+                "words": [
+                    "LUXEMBOURG",
+                    "PAYS-BAS",
+                    "BRÉSIL",
+                    "BELGIQUE"
+                ]
             },
             {
                 "name": "Îles partagées entre plusieurs pays",
                 "emoji": "🏝️",
-                "words": ["BORNÉO", "HISPANIOLA", "NOUVELLE-GUINÉE", "TERRE DE FEU"]
+                "words": [
+                    "BORNÉO",
+                    "HISPANIOLA",
+                    "NOUVELLE-GUINÉE",
+                    "TERRE DE FEU"
+                ]
             }
         ]
     },
@@ -1126,22 +2006,42 @@
             {
                 "name": "Rayons",
                 "emoji": "☀️",
-                "words": ["SOLAIRE", "LASER", "GAMMA", "COSMIQUE"]
+                "words": [
+                    "SOLAIRE",
+                    "LASER",
+                    "GAMMA",
+                    "COSMIQUE"
+                ]
             },
             {
                 "name": "___ noire",
                 "emoji": "⚫",
-                "words": ["IDÉE", "MAGIE", "PISTE", "CEINTURE"]
+                "words": [
+                    "IDÉE",
+                    "MAGIE",
+                    "PISTE",
+                    "CEINTURE"
+                ]
             },
             {
                 "name": "Satellites de Saturne",
                 "emoji": "🪐",
-                "words": ["TITAN", "MIMAS", "DIONÉ", "RHÉA"]
+                "words": [
+                    "TITAN",
+                    "MIMAS",
+                    "DIONÉ",
+                    "RHÉA"
+                ]
             },
             {
                 "name": "Le « quarteron » des généraux",
                 "emoji": "🎖️",
-                "words": ["CHALLE", "JOUHAUD", "SALAN", "ZELLER"]
+                "words": [
+                    "CHALLE",
+                    "JOUHAUD",
+                    "SALAN",
+                    "ZELLER"
+                ]
             }
         ]
     },
@@ -1151,22 +2051,42 @@
             {
                 "name": "Chaussures",
                 "emoji": "👠",
-                "words": ["ESCARPIN", "MOCASSIN", "BOTTINE", "SANDALE"]
+                "words": [
+                    "ESCARPIN",
+                    "MOCASSIN",
+                    "BOTTINE",
+                    "SANDALE"
+                ]
             },
             {
                 "name": "Champignons",
                 "emoji": "🍄",
-                "words": ["CÈPE", "GIROLLE", "MORILLE", "TRUFFE"]
+                "words": [
+                    "CÈPE",
+                    "GIROLLE",
+                    "MORILLE",
+                    "TRUFFE"
+                ]
             },
             {
                 "name": "Venise",
                 "emoji": "🎭",
-                "words": ["RIALTO", "MURANO", "LIDO", "DOGE"]
+                "words": [
+                    "RIALTO",
+                    "MURANO",
+                    "LIDO",
+                    "DOGE"
+                ]
             },
             {
                 "name": "Tête de ___",
                 "emoji": "🧠",
-                "words": ["LINOTTE", "LISTE", "MULE", "GONDOLE"]
+                "words": [
+                    "LINOTTE",
+                    "LISTE",
+                    "MULE",
+                    "GONDOLE"
+                ]
             }
         ]
     },
@@ -1176,22 +2096,42 @@
             {
                 "name": "Dans la crèche",
                 "emoji": "🐑",
-                "words": ["ÂNE", "BŒUF", "BERGER", "ANGE"]
+                "words": [
+                    "ÂNE",
+                    "BŒUF",
+                    "BERGER",
+                    "ANGE"
+                ]
             },
             {
                 "name": "Bien élevé",
                 "emoji": "🎩",
-                "words": ["POLI", "CIVIL", "AIMABLE", "COURTOIS"]
+                "words": [
+                    "POLI",
+                    "CIVIL",
+                    "AIMABLE",
+                    "COURTOIS"
+                ]
             },
             {
                 "name": "Prédisent l'avenir",
                 "emoji": "🔮",
-                "words": ["MAGE", "AUGURE", "SIBYLLE", "PYTHIE"]
+                "words": [
+                    "MAGE",
+                    "AUGURE",
+                    "SIBYLLE",
+                    "PYTHIE"
+                ]
             },
             {
                 "name": "Précédés de « mal »",
                 "emoji": "😖",
-                "words": ["VOYANT", "ADROIT", "SAIN", "CHANCE"]
+                "words": [
+                    "VOYANT",
+                    "ADROIT",
+                    "SAIN",
+                    "CHANCE"
+                ]
             }
         ]
     },
@@ -1201,22 +2141,42 @@
             {
                 "name": "Agrumes",
                 "emoji": "🍊",
-                "words": ["CLÉMENTINE", "POMELO", "KUMQUAT", "BERGAMOTE"]
+                "words": [
+                    "CLÉMENTINE",
+                    "POMELO",
+                    "KUMQUAT",
+                    "BERGAMOTE"
+                ]
             },
             {
                 "name": "Opérateurs téléphoniques",
                 "emoji": "📱",
-                "words": ["ORANGE", "FREE", "SFR", "BOUYGUES"]
+                "words": [
+                    "ORANGE",
+                    "FREE",
+                    "SFR",
+                    "BOUYGUES"
+                ]
             },
             {
                 "name": "Villes du Vaucluse",
                 "emoji": "🏰",
-                "words": ["AVIGNON", "CARPENTRAS", "CAVAILLON", "APT"]
+                "words": [
+                    "AVIGNON",
+                    "CARPENTRAS",
+                    "CAVAILLON",
+                    "APT"
+                ]
             },
             {
                 "name": "Presse-___",
                 "emoji": "🗜️",
-                "words": ["CITRON", "AIL", "PURÉE", "PAPIER"]
+                "words": [
+                    "CITRON",
+                    "AIL",
+                    "PURÉE",
+                    "PAPIER"
+                ]
             }
         ]
     },
@@ -1226,22 +2186,42 @@
             {
                 "name": "Grades militaires",
                 "emoji": "🪖",
-                "words": ["CAPORAL", "ADJUDANT", "COLONEL", "GÉNÉRAL"]
+                "words": [
+                    "CAPORAL",
+                    "ADJUDANT",
+                    "COLONEL",
+                    "GÉNÉRAL"
+                ]
             },
             {
                 "name": "Escrime",
                 "emoji": "🤺",
-                "words": ["FLEURET", "RIPOSTE", "BOTTE", "PLASTRON"]
+                "words": [
+                    "FLEURET",
+                    "RIPOSTE",
+                    "BOTTE",
+                    "PLASTRON"
+                ]
             },
             {
                 "name": "Batailles de la Grande Guerre",
                 "emoji": "🗺️",
-                "words": ["VERDUN", "SOMME", "MARNE", "YPRES"]
+                "words": [
+                    "VERDUN",
+                    "SOMME",
+                    "MARNE",
+                    "YPRES"
+                ]
             },
             {
                 "name": "___ d'armes",
                 "emoji": "⚔️",
-                "words": ["FAIT", "PORT", "FRÈRE", "MAÎTRE"]
+                "words": [
+                    "FAIT",
+                    "PORT",
+                    "FRÈRE",
+                    "MAÎTRE"
+                ]
             }
         ]
     },
@@ -1252,22 +2232,42 @@
             {
                 "name": "Jouets à forme humaine",
                 "emoji": "🧸",
-                "words": ["POUPÉE", "BAIGNEUR", "PLAYMOBIL", "POLICHINELLE"]
+                "words": [
+                    "POUPÉE",
+                    "BAIGNEUR",
+                    "PLAYMOBIL",
+                    "POLICHINELLE"
+                ]
             },
             {
                 "name": "Villes de traités de paix",
                 "emoji": "🕊️",
-                "words": ["VERSAILLES", "UTRECHT", "SÈVRES", "PARIS"]
+                "words": [
+                    "VERSAILLES",
+                    "UTRECHT",
+                    "SÈVRES",
+                    "PARIS"
+                ]
             },
             {
                 "name": "Pays d'Europe à langue non indo-européenne",
                 "emoji": "🗣️",
-                "words": ["PAYS BASQUE", "HONGRIE", "MALTE", "TURQUIE"]
+                "words": [
+                    "PAYS BASQUE",
+                    "HONGRIE",
+                    "MALTE",
+                    "TURQUIE"
+                ]
             },
             {
                 "name": "Syllabes inversées → un autre mot",
                 "emoji": "🔄",
-                "words": ["PANTIN", "MONCEAU", "YUCCA", "ROSÉ"]
+                "words": [
+                    "PANTIN",
+                    "MONCEAU",
+                    "YUCCA",
+                    "ROSÉ"
+                ]
             }
         ]
     },
@@ -1278,22 +2278,42 @@
             {
                 "name": "Activités en plein air",
                 "emoji": "🧗",
-                "words": ["ESCALADE", "RANDONNÉE", "CUEILLETTE", "TRAIL"]
+                "words": [
+                    "ESCALADE",
+                    "RANDONNÉE",
+                    "CUEILLETTE",
+                    "TRAIL"
+                ]
             },
             {
                 "name": "Massifs montagneux français",
                 "emoji": "🏔️",
-                "words": ["ALPES", "JURA", "VOSGES", "CORSE"]
+                "words": [
+                    "ALPES",
+                    "JURA",
+                    "VOSGES",
+                    "CORSE"
+                ]
             },
             {
                 "name": "Chiens de berger",
                 "emoji": "🐕",
-                "words": ["SUISSE", "BELGE", "BEAUCE", "PYRÉNÉES"]
+                "words": [
+                    "SUISSE",
+                    "BELGE",
+                    "BEAUCE",
+                    "PYRÉNÉES"
+                ]
             },
             {
                 "name": "Anciennes provinces françaises",
                 "emoji": "👑",
-                "words": ["MARCHE", "PERCHE", "ANJOU", "FOIX"]
+                "words": [
+                    "MARCHE",
+                    "PERCHE",
+                    "ANJOU",
+                    "FOIX"
+                ]
             }
         ]
     },
@@ -1304,22 +2324,42 @@
             {
                 "name": "Animaux à écailles",
                 "emoji": "🦎",
-                "words": ["TORTUE ÉTOILÉE", "GECKO LÉOPARD", "MONARQUE", "POISSON CLOWN"]
+                "words": [
+                    "TORTUE ÉTOILÉE",
+                    "GECKO LÉOPARD",
+                    "MONARQUE",
+                    "POISSON CLOWN"
+                ]
             },
             {
                 "name": "Surnoms de pays",
                 "emoji": "🗺️",
-                "words": ["LONG NUAGE BLANC", "SOURIRE", "MATIN CALME", "SOLEIL LEVANT"]
+                "words": [
+                    "LONG NUAGE BLANC",
+                    "SOURIRE",
+                    "MATIN CALME",
+                    "SOLEIL LEVANT"
+                ]
             },
             {
                 "name": "Lieux collectifs dans une caserne",
                 "emoji": "🪖",
-                "words": ["ORDINAIRE", "FOYER", "MESS", "DORTOIR"]
+                "words": [
+                    "ORDINAIRE",
+                    "FOYER",
+                    "MESS",
+                    "DORTOIR"
+                ]
             },
             {
                 "name": "« Je ___ » = « je dissimule » (à l'oral)",
                 "emoji": "🙊",
-                "words": ["SELLE", "MÛR", "CASH", "TAIE"]
+                "words": [
+                    "SELLE",
+                    "MÛR",
+                    "CASH",
+                    "TAIE"
+                ]
             }
         ]
     },
@@ -1330,22 +2370,42 @@
             {
                 "name": "Échelles des temps géologiques",
                 "emoji": "🪨",
-                "words": ["ÉON", "PÉRIODE", "ÉPOQUE", "ÂGE"]
+                "words": [
+                    "ÉON",
+                    "PÉRIODE",
+                    "ÉPOQUE",
+                    "ÂGE"
+                ]
             },
             {
                 "name": "Synonymes de tempo",
                 "emoji": "🎼",
-                "words": ["CADENCE", "MESURE", "MOUVEMENT", "ALLURE"]
+                "words": [
+                    "CADENCE",
+                    "MESURE",
+                    "MOUVEMENT",
+                    "ALLURE"
+                ]
             },
             {
                 "name": "___ X",
                 "emoji": "❌",
-                "words": ["RAYON", "TEMPS", "CLASSÉ", "GÉNÉRATION"]
+                "words": [
+                    "RAYON",
+                    "TEMPS",
+                    "CLASSÉ",
+                    "GÉNÉRATION"
+                ]
             },
             {
                 "name": "Extinction (de/des) ___",
                 "emoji": "🧯",
-                "words": ["MASSE", "VOIX", "FEUX", "REBELLION"]
+                "words": [
+                    "MASSE",
+                    "VOIX",
+                    "FEUX",
+                    "REBELLION"
+                ]
             }
         ]
     },
@@ -1355,22 +2415,42 @@
             {
                 "name": "Outils de jardin",
                 "emoji": "🌱",
-                "words": ["RÂTEAU", "BINETTE", "SÉCATEUR", "BROUETTE"]
+                "words": [
+                    "RÂTEAU",
+                    "BINETTE",
+                    "SÉCATEUR",
+                    "BROUETTE"
+                ]
             },
             {
                 "name": "Conifères",
                 "emoji": "🌲",
-                "words": ["MÉLÈZE", "CÈDRE", "ÉPICÉA", "CYPRÈS"]
+                "words": [
+                    "MÉLÈZE",
+                    "CÈDRE",
+                    "ÉPICÉA",
+                    "CYPRÈS"
+                ]
             },
             {
                 "name": "Personnages de la Genèse",
                 "emoji": "📜",
-                "words": ["ÈVE", "CAÏN", "ABEL", "NOÉ"]
+                "words": [
+                    "ÈVE",
+                    "CAÏN",
+                    "ABEL",
+                    "NOÉ"
+                ]
             },
             {
                 "name": "Pomme de ___ / Pomme d'___",
                 "emoji": "🍎",
-                "words": ["PIN", "ADAM", "ARROSOIR", "DISCORDE"]
+                "words": [
+                    "PIN",
+                    "ADAM",
+                    "ARROSOIR",
+                    "DISCORDE"
+                ]
             }
         ]
     },
@@ -1380,22 +2460,42 @@
             {
                 "name": "Modes de cuisson",
                 "emoji": "🍳",
-                "words": ["POCHÉ", "BRAISÉ", "SAUTÉ", "FLAMBÉ"]
+                "words": [
+                    "POCHÉ",
+                    "BRAISÉ",
+                    "SAUTÉ",
+                    "FLAMBÉ"
+                ]
             },
             {
                 "name": "En colère",
                 "emoji": "😠",
-                "words": ["FÂCHÉ", "FURIEUX", "EXASPÉRÉ", "COURROUCÉ"]
+                "words": [
+                    "FÂCHÉ",
+                    "FURIEUX",
+                    "EXASPÉRÉ",
+                    "COURROUCÉ"
+                ]
             },
             {
                 "name": "Personnages de l'Iliade",
                 "emoji": "🏛️",
-                "words": ["ACHILLE", "HECTOR", "ULYSSE", "PATROCLE"]
+                "words": [
+                    "ACHILLE",
+                    "HECTOR",
+                    "ULYSSE",
+                    "PATROCLE"
+                ]
             },
             {
                 "name": "Se lisent en lettres : OQP, KC, LN, NRV",
                 "emoji": "🔤",
-                "words": ["OCCUPÉ", "CASSÉ", "HÉLÈNE", "ÉNERVÉ"]
+                "words": [
+                    "OCCUPÉ",
+                    "CASSÉ",
+                    "HÉLÈNE",
+                    "ÉNERVÉ"
+                ]
             }
         ]
     },
@@ -1405,22 +2505,42 @@
             {
                 "name": "Accessoires pour cheveux",
                 "emoji": "🎀",
-                "words": ["BARRETTE", "SERRE-TÊTE", "BANDEAU", "PINCE"]
+                "words": [
+                    "BARRETTE",
+                    "SERRE-TÊTE",
+                    "BANDEAU",
+                    "PINCE"
+                ]
             },
             {
                 "name": "Mots doux",
                 "emoji": "💕",
-                "words": ["TRÉSOR", "LOULOU", "CHOUCHOU", "POUSSIN"]
+                "words": [
+                    "TRÉSOR",
+                    "LOULOU",
+                    "CHOUCHOU",
+                    "POUSSIN"
+                ]
             },
             {
                 "name": "Femelles d'animaux",
                 "emoji": "🦌",
-                "words": ["HASE", "LAIE", "BICHE", "POULE"]
+                "words": [
+                    "HASE",
+                    "LAIE",
+                    "BICHE",
+                    "POULE"
+                ]
             },
             {
                 "name": "Épingle à ___",
                 "emoji": "🧷",
-                "words": ["CHEVEUX", "NOURRICE", "CHAPEAU", "LINGE"]
+                "words": [
+                    "CHEVEUX",
+                    "NOURRICE",
+                    "CHAPEAU",
+                    "LINGE"
+                ]
             }
         ]
     },
@@ -1430,22 +2550,42 @@
             {
                 "name": "Engins de chantier",
                 "emoji": "🚧",
-                "words": ["PELLETEUSE", "BULLDOZER", "BÉTONNIÈRE", "TRACTOPELLE"]
+                "words": [
+                    "PELLETEUSE",
+                    "BULLDOZER",
+                    "BÉTONNIÈRE",
+                    "TRACTOPELLE"
+                ]
             },
             {
                 "name": "Parties d'un livre",
                 "emoji": "📖",
-                "words": ["PRÉFACE", "CHAPITRE", "SOMMAIRE", "ÉPILOGUE"]
+                "words": [
+                    "PRÉFACE",
+                    "CHAPITRE",
+                    "SOMMAIRE",
+                    "ÉPILOGUE"
+                ]
             },
             {
                 "name": "Échassiers",
                 "emoji": "🦩",
-                "words": ["HÉRON", "CIGOGNE", "FLAMANT", "IBIS"]
+                "words": [
+                    "HÉRON",
+                    "CIGOGNE",
+                    "FLAMANT",
+                    "IBIS"
+                ]
             },
             {
                 "name": "Pied de ___",
                 "emoji": "🦶",
-                "words": ["GRUE", "PAGE", "GUERRE", "VIGNE"]
+                "words": [
+                    "GRUE",
+                    "PAGE",
+                    "GUERRE",
+                    "VIGNE"
+                ]
             }
         ]
     },
@@ -1455,22 +2595,42 @@
             {
                 "name": "Maladies infantiles",
                 "emoji": "🤒",
-                "words": ["ROUGEOLE", "VARICELLE", "OREILLONS", "SCARLATINE"]
+                "words": [
+                    "ROUGEOLE",
+                    "VARICELLE",
+                    "OREILLONS",
+                    "SCARLATINE"
+                ]
             },
             {
                 "name": "Jeux de cour de récré",
                 "emoji": "🧒",
-                "words": ["BILLES", "MARELLE", "OSSELETS", "ÉLASTIQUE"]
+                "words": [
+                    "BILLES",
+                    "MARELLE",
+                    "OSSELETS",
+                    "ÉLASTIQUE"
+                ]
             },
             {
                 "name": "Anciennes armes à feu",
                 "emoji": "💥",
-                "words": ["MOUSQUET", "TROMBLON", "COULEUVRINE", "BOMBARDE"]
+                "words": [
+                    "MOUSQUET",
+                    "TROMBLON",
+                    "COULEUVRINE",
+                    "BOMBARDE"
+                ]
             },
             {
                 "name": "Cachent un oiseau",
                 "emoji": "🐦",
-                "words": ["COQUELUCHE", "ARQUEBUSE", "TOUPIE", "ÉCAILLE"]
+                "words": [
+                    "COQUELUCHE",
+                    "ARQUEBUSE",
+                    "TOUPIE",
+                    "ÉCAILLE"
+                ]
             }
         ]
     },
@@ -1481,22 +2641,42 @@
             {
                 "name": "Désignent une belle femme",
                 "emoji": "😍",
-                "words": ["BOMBE", "BEAUTÉ", "AVION DE CHASSE", "CANON"]
+                "words": [
+                    "BOMBE",
+                    "BEAUTÉ",
+                    "AVION DE CHASSE",
+                    "CANON"
+                ]
             },
             {
                 "name": "Livres bibliques",
                 "emoji": "📖",
-                "words": ["NOMBRES", "SAGESSE", "JUGES", "APOCALYPSE"]
+                "words": [
+                    "NOMBRES",
+                    "SAGESSE",
+                    "JUGES",
+                    "APOCALYPSE"
+                ]
             },
             {
                 "name": "Mots issus du nahuatl",
                 "emoji": "🌋",
-                "words": ["POPOCATÉPETL", "CHOCOLAT", "AVOCAT", "TOMATE"]
+                "words": [
+                    "POPOCATÉPETL",
+                    "CHOCOLAT",
+                    "AVOCAT",
+                    "TOMATE"
+                ]
             },
             {
                 "name": "Finissent par un membre de la famille (à l'oral)",
                 "emoji": "👨‍👩‍👧",
-                "words": ["DÉTENTE", "HOMER", "ORIFICE", "DOUCEUR"]
+                "words": [
+                    "DÉTENTE",
+                    "HOMER",
+                    "ORIFICE",
+                    "DOUCEUR"
+                ]
             }
         ]
     },
@@ -1507,22 +2687,42 @@
             {
                 "name": "Sortes de papier",
                 "emoji": "📜",
-                "words": ["ARMÉNIE", "PAPYRUS", "MÂCHÉ", "MARBRÉ"]
+                "words": [
+                    "ARMÉNIE",
+                    "PAPYRUS",
+                    "MÂCHÉ",
+                    "MARBRÉ"
+                ]
             },
             {
                 "name": "Papillons",
                 "emoji": "🦋",
-                "words": ["SPHINX", "CLÉOPÂTRE", "MONARQUE", "FLAMBÉ"]
+                "words": [
+                    "SPHINX",
+                    "CLÉOPÂTRE",
+                    "MONARQUE",
+                    "FLAMBÉ"
+                ]
             },
             {
                 "name": "Tissus",
                 "emoji": "🧵",
-                "words": ["INDIENNE", "DAMAS", "MOIRÉ", "CRÊPE"]
+                "words": [
+                    "INDIENNE",
+                    "DAMAS",
+                    "MOIRÉ",
+                    "CRÊPE"
+                ]
             },
             {
                 "name": "Anciens jeux de cartes",
                 "emoji": "🃏",
-                "words": ["PHARAON", "MOUCHE", "ÉCARTÉ", "PIQUET"]
+                "words": [
+                    "PHARAON",
+                    "MOUCHE",
+                    "ÉCARTÉ",
+                    "PIQUET"
+                ]
             }
         ]
     },
@@ -1533,22 +2733,42 @@
             {
                 "name": "Enceintes sportives",
                 "emoji": "🏟️",
-                "words": ["GEOFFROY-GUICHARD", "BOLLAERT", "ERNEST-WALLON", "BEAUBLANC"]
+                "words": [
+                    "GEOFFROY-GUICHARD",
+                    "BOLLAERT",
+                    "ERNEST-WALLON",
+                    "BEAUBLANC"
+                ]
             },
             {
                 "name": "Pêche",
                 "emoji": "🎣",
-                "words": ["BATEAU", "LIGNE", "FILET", "LANCER"]
+                "words": [
+                    "BATEAU",
+                    "LIGNE",
+                    "FILET",
+                    "LANCER"
+                ]
             },
             {
                 "name": "Corps humain",
                 "emoji": "🦴",
-                "words": ["MARTEAU", "DISQUE", "TALON", "MAIN"]
+                "words": [
+                    "MARTEAU",
+                    "DISQUE",
+                    "TALON",
+                    "MAIN"
+                ]
             },
             {
                 "name": "Parties d'instruments",
                 "emoji": "🎷",
-                "words": ["ANCHE", "EMBOUCHURE", "TOUCHE", "CORDE"]
+                "words": [
+                    "ANCHE",
+                    "EMBOUCHURE",
+                    "TOUCHE",
+                    "CORDE"
+                ]
             }
         ]
     },
@@ -1558,22 +2778,42 @@
             {
                 "name": "Doigts de la main",
                 "emoji": "✋",
-                "words": ["POUCE", "INDEX", "ANNULAIRE", "AURICULAIRE"]
+                "words": [
+                    "POUCE",
+                    "INDEX",
+                    "ANNULAIRE",
+                    "AURICULAIRE"
+                ]
             },
             {
                 "name": "Solfège",
                 "emoji": "🎼",
-                "words": ["MAJEUR", "DIÈSE", "BÉMOL", "BÉCARRE"]
+                "words": [
+                    "MAJEUR",
+                    "DIÈSE",
+                    "BÉMOL",
+                    "BÉCARRE"
+                ]
             },
             {
                 "name": "Une idiote, familièrement",
                 "emoji": "🙄",
-                "words": ["BÉCASSE", "GOURDE", "CRUCHE", "COURGE"]
+                "words": [
+                    "BÉCASSE",
+                    "GOURDE",
+                    "CRUCHE",
+                    "COURGE"
+                ]
             },
             {
                 "name": "Un pays + une lettre",
                 "emoji": "🌍",
-                "words": ["MALIN", "ROMAN", "CHINER", "DINDE"]
+                "words": [
+                    "MALIN",
+                    "ROMAN",
+                    "CHINER",
+                    "DINDE"
+                ]
             }
         ]
     },
@@ -1584,22 +2824,42 @@
             {
                 "name": "Sans importance",
                 "emoji": "🤏",
-                "words": ["BRICOLE", "VÉTILLE", "DÉTAIL", "BAGATELLE"]
+                "words": [
+                    "BRICOLE",
+                    "VÉTILLE",
+                    "DÉTAIL",
+                    "BAGATELLE"
+                ]
             },
             {
                 "name": "Nouvelle…",
                 "emoji": "🆕",
-                "words": ["DONNE", "HÉLOÏSE", "ANNÉE", "POLICIÈRE"]
+                "words": [
+                    "DONNE",
+                    "HÉLOÏSE",
+                    "ANNÉE",
+                    "POLICIÈRE"
+                ]
             },
             {
                 "name": "On y entend un rongeur",
                 "emoji": "🐭",
-                "words": ["SOURIANTE", "AMSTERDAM", "CASTORAMA", "SCÉLÉRAT"]
+                "words": [
+                    "SOURIANTE",
+                    "AMSTERDAM",
+                    "CASTORAMA",
+                    "SCÉLÉRAT"
+                ]
             },
             {
                 "name": "Alternance consonne/voyelle",
                 "emoji": "🔤",
-                "words": ["BIBELOT", "HÉLÉNA", "MALAGA", "LÉGÈRETÉ"]
+                "words": [
+                    "BIBELOT",
+                    "HÉLÉNA",
+                    "MALAGA",
+                    "LÉGÈRETÉ"
+                ]
             }
         ]
     },
@@ -1610,22 +2870,42 @@
             {
                 "name": "Synonymes de crédule",
                 "emoji": "😇",
-                "words": ["PIGEON", "CANDIDE", "DUPE", "JOBARD"]
+                "words": [
+                    "PIGEON",
+                    "CANDIDE",
+                    "DUPE",
+                    "JOBARD"
+                ]
             },
             {
                 "name": "Villes rebaptisées au XXe siècle",
                 "emoji": "🏷️",
-                "words": ["MUMBAI", "OSLO", "SAINT-PÉTERSBOURG", "ISTANBUL"]
+                "words": [
+                    "MUMBAI",
+                    "OSLO",
+                    "SAINT-PÉTERSBOURG",
+                    "ISTANBUL"
+                ]
             },
             {
                 "name": "Équipementiers sportifs",
                 "emoji": "👕",
-                "words": ["MACRON", "JOMA", "KAPPA", "HUMMEL"]
+                "words": [
+                    "MACRON",
+                    "JOMA",
+                    "KAPPA",
+                    "HUMMEL"
+                ]
             },
             {
                 "name": "Ont accueilli deux Expositions universelles",
                 "emoji": "🎡",
-                "words": ["OSAKA", "MILAN", "CHICAGO", "BARCELONE"]
+                "words": [
+                    "OSAKA",
+                    "MILAN",
+                    "CHICAGO",
+                    "BARCELONE"
+                ]
             }
         ]
     },
@@ -1636,22 +2916,42 @@
             {
                 "name": "Se déplacent sur deux pattes",
                 "emoji": "🐾",
-                "words": ["POULE", "KANGOUROU", "PIGEON", "AUTRUCHE"]
+                "words": [
+                    "POULE",
+                    "KANGOUROU",
+                    "PIGEON",
+                    "AUTRUCHE"
+                ]
             },
             {
                 "name": "Marques à nom d'animal",
                 "emoji": "🏷️",
-                "words": ["PUMA", "POULAIN", "AIGLE", "JAGUAR"]
+                "words": [
+                    "PUMA",
+                    "POULAIN",
+                    "AIGLE",
+                    "JAGUAR"
+                ]
             },
             {
                 "name": "Prénoms où l'on entend un fruit",
                 "emoji": "🍑",
-                "words": ["BENOÎT", "AMANDINE", "OLIVIER", "MIRABELLE"]
+                "words": [
+                    "BENOÎT",
+                    "AMANDINE",
+                    "OLIVIER",
+                    "MIRABELLE"
+                ]
             },
             {
                 "name": "Prénoms où l'on entend un animal",
                 "emoji": "🐈",
-                "words": ["DIANE", "SERGE", "ÉGLANTINE", "NATACHA"]
+                "words": [
+                    "DIANE",
+                    "SERGE",
+                    "ÉGLANTINE",
+                    "NATACHA"
+                ]
             }
         ]
     },
@@ -1662,22 +2962,42 @@
             {
                 "name": "« Rue » en différentes langues",
                 "emoji": "🛣️",
-                "words": ["STREET", "RUE", "CALLE", "STRASSE"]
+                "words": [
+                    "STREET",
+                    "RUE",
+                    "CALLE",
+                    "STRASSE"
+                ]
             },
             {
                 "name": "Se redoublent avec un A",
                 "emoji": "🔁",
-                "words": ["MIC", "TIC", "CLIC", "ZIG"]
+                "words": [
+                    "MIC",
+                    "TIC",
+                    "CLIC",
+                    "ZIG"
+                ]
             },
             {
                 "name": "Troubles psychiques",
                 "emoji": "🧠",
-                "words": ["TOC", "TSA", "TICS", "TDI"]
+                "words": [
+                    "TOC",
+                    "TSA",
+                    "TICS",
+                    "TDI"
+                ]
             },
             {
                 "name": "Se prononcent S-voyelle-S",
                 "emoji": "🐍",
-                "words": ["SAUCE", "SIX", "SAS", "CESSE"]
+                "words": [
+                    "SAUCE",
+                    "SIX",
+                    "SAS",
+                    "CESSE"
+                ]
             }
         ]
     },
@@ -1687,22 +3007,42 @@
             {
                 "name": "Dans la bouche",
                 "emoji": "👄",
-                "words": ["LANGUE", "PALAIS", "GENCIVE", "LUETTE"]
+                "words": [
+                    "LANGUE",
+                    "PALAIS",
+                    "GENCIVE",
+                    "LUETTE"
+                ]
             },
             {
                 "name": "Parties d'une montre",
                 "emoji": "⌚",
-                "words": ["CADRAN", "BRACELET", "BOÎTIER", "COURONNE"]
+                "words": [
+                    "CADRAN",
+                    "BRACELET",
+                    "BOÎTIER",
+                    "COURONNE"
+                ]
             },
             {
                 "name": "Casse-___",
                 "emoji": "🔨",
-                "words": ["NOIX", "CROÛTE", "COU", "PIEDS"]
+                "words": [
+                    "NOIX",
+                    "CROÛTE",
+                    "COU",
+                    "PIEDS"
+                ]
             },
             {
                 "name": "Désignent un sommet",
                 "emoji": "🏔️",
-                "words": ["AIGUILLE", "DENT", "DÔME", "BALLON"]
+                "words": [
+                    "AIGUILLE",
+                    "DENT",
+                    "DÔME",
+                    "BALLON"
+                ]
             }
         ]
     },
@@ -1712,22 +3052,42 @@
             {
                 "name": "Se plient",
                 "emoji": "☂️",
-                "words": ["ÉVENTAIL", "PARAPLUIE", "TRANSAT", "PARAVENT"]
+                "words": [
+                    "ÉVENTAIL",
+                    "PARAPLUIE",
+                    "TRANSAT",
+                    "PARAVENT"
+                ]
             },
             {
                 "name": "Ont des dents",
                 "emoji": "🦷",
-                "words": ["PEIGNE", "SCIE", "RÂTEAU", "FOURCHETTE"]
+                "words": [
+                    "PEIGNE",
+                    "SCIE",
+                    "RÂTEAU",
+                    "FOURCHETTE"
+                ]
             },
             {
                 "name": "Ont des ailes",
                 "emoji": "🕊️",
-                "words": ["MOULIN", "NEZ", "CHÂTEAU", "AVION"]
+                "words": [
+                    "MOULIN",
+                    "NEZ",
+                    "CHÂTEAU",
+                    "AVION"
+                ]
             },
             {
                 "name": "Nœud ___",
                 "emoji": "🎀",
-                "words": ["PAPILLON", "COULANT", "PLAT", "MARIN"]
+                "words": [
+                    "PAPILLON",
+                    "COULANT",
+                    "PLAT",
+                    "MARIN"
+                ]
             }
         ]
     },
@@ -1738,22 +3098,42 @@
             {
                 "name": "Herbes aromatiques",
                 "emoji": "🌿",
-                "words": ["MENTHE", "CORIANDRE", "CIBOULETTE", "BASILIC"]
+                "words": [
+                    "MENTHE",
+                    "CORIANDRE",
+                    "CIBOULETTE",
+                    "BASILIC"
+                ]
             },
             {
                 "name": "Nuances de couleur",
                 "emoji": "🎨",
-                "words": ["SAUMON", "CANARD", "MAUVE", "ROSE"]
+                "words": [
+                    "SAUMON",
+                    "CANARD",
+                    "MAUVE",
+                    "ROSE"
+                ]
             },
             {
                 "name": "Le CH se prononce K",
                 "emoji": "🔊",
-                "words": ["ORCHIDÉE", "ÉCHO", "CHŒUR", "CHAOS"]
+                "words": [
+                    "ORCHIDÉE",
+                    "ÉCHO",
+                    "CHŒUR",
+                    "CHAOS"
+                ]
             },
             {
                 "name": "Cachent une couleur",
                 "emoji": "🕵️",
-                "words": ["PEIGNOIR", "VERTIGE", "BRUNCH", "PROSE"]
+                "words": [
+                    "PEIGNOIR",
+                    "VERTIGE",
+                    "BRUNCH",
+                    "PROSE"
+                ]
             }
         ]
     },
@@ -1763,22 +3143,42 @@
             {
                 "name": "Poissons d'eau douce",
                 "emoji": "🐟",
-                "words": ["BROCHET", "SANDRE", "TANCHE", "PERCHE"]
+                "words": [
+                    "BROCHET",
+                    "SANDRE",
+                    "TANCHE",
+                    "PERCHE"
+                ]
             },
             {
                 "name": "Se tendent",
                 "emoji": "🏹",
-                "words": ["PIÈGE", "OREILLE", "ARC", "FILET"]
+                "words": [
+                    "PIÈGE",
+                    "OREILLE",
+                    "ARC",
+                    "FILET"
+                ]
             },
             {
                 "name": "Os du corps humain",
                 "emoji": "🦴",
-                "words": ["ATLAS", "ENCLUME", "ÉTRIER", "RADIUS"]
+                "words": [
+                    "ATLAS",
+                    "ENCLUME",
+                    "ÉTRIER",
+                    "RADIUS"
+                ]
             },
             {
                 "name": "Commencent une locution latine",
                 "emoji": "🏛️",
-                "words": ["CARPE", "VICE", "NOTA", "ALTER"]
+                "words": [
+                    "CARPE",
+                    "VICE",
+                    "NOTA",
+                    "ALTER"
+                ]
             }
         ]
     },
@@ -1788,22 +3188,42 @@
             {
                 "name": "Synonymes de boue",
                 "emoji": "🥾",
-                "words": ["FANGE", "GADOUE", "BOURBE", "BOUILLASSE"]
+                "words": [
+                    "FANGE",
+                    "GADOUE",
+                    "BOURBE",
+                    "BOUILLASSE"
+                ]
             },
             {
                 "name": "Parties d'un escalier",
                 "emoji": "🪜",
-                "words": ["MARCHE", "PALIER", "RAMPE", "LIMON"]
+                "words": [
+                    "MARCHE",
+                    "PALIER",
+                    "RAMPE",
+                    "LIMON"
+                ]
             },
             {
                 "name": "Dégustation du vin",
                 "emoji": "🍷",
-                "words": ["NEZ", "BOUCHE", "LARMES", "ATTAQUE"]
+                "words": [
+                    "NEZ",
+                    "BOUCHE",
+                    "LARMES",
+                    "ATTAQUE"
+                ]
             },
             {
                 "name": "Garde-___",
                 "emoji": "🛡️",
-                "words": ["MANGER", "FOU", "BOUE", "ROBE"]
+                "words": [
+                    "MANGER",
+                    "FOU",
+                    "BOUE",
+                    "ROBE"
+                ]
             }
         ]
     },
@@ -1813,22 +3233,42 @@
             {
                 "name": "Sports d'hiver",
                 "emoji": "⛷️",
-                "words": ["LUGE", "BIATHLON", "CURLING", "BOBSLEIGH"]
+                "words": [
+                    "LUGE",
+                    "BIATHLON",
+                    "CURLING",
+                    "BOBSLEIGH"
+                ]
             },
             {
                 "name": "Ont une queue",
                 "emoji": "🎹",
-                "words": ["PIANO", "COMÈTE", "CERISE", "CASSEROLE"]
+                "words": [
+                    "PIANO",
+                    "COMÈTE",
+                    "CERISE",
+                    "CASSEROLE"
+                ]
             },
             {
                 "name": "Mots venus du norvégien",
                 "emoji": "🇳🇴",
-                "words": ["SKI", "FJORD", "KRILL", "LEMMING"]
+                "words": [
+                    "SKI",
+                    "FJORD",
+                    "KRILL",
+                    "LEMMING"
+                ]
             },
             {
                 "name": "Contiennent les cinq voyelles",
                 "emoji": "🔤",
-                "words": ["OISEAU", "ÉQUATION", "BOULANGERIE", "AUTOMOBILE"]
+                "words": [
+                    "OISEAU",
+                    "ÉQUATION",
+                    "BOULANGERIE",
+                    "AUTOMOBILE"
+                ]
             }
         ]
     },
@@ -1838,22 +3278,42 @@
             {
                 "name": "Pour écrire ou dessiner",
                 "emoji": "✏️",
-                "words": ["STYLO", "CRAYON", "CRAIE", "FUSAIN"]
+                "words": [
+                    "STYLO",
+                    "CRAYON",
+                    "CRAIE",
+                    "FUSAIN"
+                ]
             },
             {
                 "name": "Chapeaux",
                 "emoji": "🎩",
-                "words": ["BÉRET", "CANOTIER", "FEUTRE", "MELON"]
+                "words": [
+                    "BÉRET",
+                    "CANOTIER",
+                    "FEUTRE",
+                    "MELON"
+                ]
             },
             {
                 "name": "Cucurbitacées",
                 "emoji": "🥒",
-                "words": ["COURGETTE", "CONCOMBRE", "PASTÈQUE", "COLOQUINTE"]
+                "words": [
+                    "COURGETTE",
+                    "CONCOMBRE",
+                    "PASTÈQUE",
+                    "COLOQUINTE"
+                ]
             },
             {
                 "name": "Commencent par un récipient",
                 "emoji": "🫙",
-                "words": ["POTIRON", "BOLIDE", "VASELINE", "BIDONVILLE"]
+                "words": [
+                    "POTIRON",
+                    "BOLIDE",
+                    "VASELINE",
+                    "BIDONVILLE"
+                ]
             }
         ]
     },
@@ -1863,22 +3323,42 @@
             {
                 "name": "Formes géométriques",
                 "emoji": "🔷",
-                "words": ["LOSANGE", "HEXAGONE", "OVALE", "RECTANGLE"]
+                "words": [
+                    "LOSANGE",
+                    "HEXAGONE",
+                    "OVALE",
+                    "RECTANGLE"
+                ]
             },
             {
                 "name": "Au cirque",
                 "emoji": "🎪",
-                "words": ["CHAPITEAU", "JONGLEUR", "PISTE", "TRAPÈZE"]
+                "words": [
+                    "CHAPITEAU",
+                    "JONGLEUR",
+                    "PISTE",
+                    "TRAPÈZE"
+                ]
             },
             {
                 "name": "Se frappent",
                 "emoji": "🔨",
-                "words": ["GONG", "MONNAIE", "CHAMPAGNE", "BALLE"]
+                "words": [
+                    "GONG",
+                    "MONNAIE",
+                    "CHAMPAGNE",
+                    "BALLE"
+                ]
             },
             {
                 "name": "___ polaire",
                 "emoji": "🐻‍❄️",
-                "words": ["CERCLE", "ÉTOILE", "OURS", "LAINE"]
+                "words": [
+                    "CERCLE",
+                    "ÉTOILE",
+                    "OURS",
+                    "LAINE"
+                ]
             }
         ]
     },
@@ -1888,22 +3368,42 @@
             {
                 "name": "Huiles végétales",
                 "emoji": "🫒",
-                "words": ["OLIVE", "COLZA", "ARACHIDE", "LIN"]
+                "words": [
+                    "OLIVE",
+                    "COLZA",
+                    "ARACHIDE",
+                    "LIN"
+                ]
             },
             {
                 "name": "Se fument",
                 "emoji": "💨",
-                "words": ["CIGARE", "SAUMON", "MAGRET", "HARENG"]
+                "words": [
+                    "CIGARE",
+                    "SAUMON",
+                    "MAGRET",
+                    "HARENG"
+                ]
             },
             {
                 "name": "Fibres naturelles",
                 "emoji": "🧶",
-                "words": ["SOIE", "JUTE", "SISAL", "ALPAGA"]
+                "words": [
+                    "SOIE",
+                    "JUTE",
+                    "SISAL",
+                    "ALPAGA"
+                ]
             },
             {
                 "name": "Personnages de Tintin",
                 "emoji": "🚀",
-                "words": ["HADDOCK", "TOURNESOL", "LAMPION", "TAPIOCA"]
+                "words": [
+                    "HADDOCK",
+                    "TOURNESOL",
+                    "LAMPION",
+                    "TAPIOCA"
+                ]
             }
         ]
     },
@@ -1913,22 +3413,42 @@
             {
                 "name": "Parties d'une fleur",
                 "emoji": "🌸",
-                "words": ["PÉTALE", "PISTIL", "ÉTAMINE", "SÉPALE"]
+                "words": [
+                    "PÉTALE",
+                    "PISTIL",
+                    "ÉTAMINE",
+                    "SÉPALE"
+                ]
             },
             {
                 "name": "Fou, familièrement",
                 "emoji": "🤪",
-                "words": ["TOQUÉ", "CINGLÉ", "TIMBRÉ", "MARTEAU"]
+                "words": [
+                    "TOQUÉ",
+                    "CINGLÉ",
+                    "TIMBRÉ",
+                    "MARTEAU"
+                ]
             },
             {
                 "name": "Éléments d'un piano",
                 "emoji": "🎹",
-                "words": ["PÉDALE", "ÉTOUFFOIR", "CLAVIER", "PUPITRE"]
+                "words": [
+                    "PÉDALE",
+                    "ÉTOUFFOIR",
+                    "CLAVIER",
+                    "PUPITRE"
+                ]
             },
             {
                 "name": "Une lettre + un prénom",
                 "emoji": "🔤",
-                "words": ["SÈVE", "SIRÈNE", "PANNE", "CALICE"]
+                "words": [
+                    "SÈVE",
+                    "SIRÈNE",
+                    "PANNE",
+                    "CALICE"
+                ]
             }
         ]
     },
@@ -1938,22 +3458,42 @@
             {
                 "name": "Arbres feuillus",
                 "emoji": "🌳",
-                "words": ["CHÊNE", "HÊTRE", "ÉRABLE", "TILLEUL"]
+                "words": [
+                    "CHÊNE",
+                    "HÊTRE",
+                    "ÉRABLE",
+                    "TILLEUL"
+                ]
             },
             {
                 "name": "Épreuves du décathlon",
                 "emoji": "🏅",
-                "words": ["HAIES", "POIDS", "JAVELOT", "LONGUEUR"]
+                "words": [
+                    "HAIES",
+                    "POIDS",
+                    "JAVELOT",
+                    "LONGUEUR"
+                ]
             },
             {
                 "name": "On les bat",
                 "emoji": "🥁",
-                "words": ["CARTES", "ŒUFS", "RECORD", "MESURE"]
+                "words": [
+                    "CARTES",
+                    "ŒUFS",
+                    "RECORD",
+                    "MESURE"
+                ]
             },
             {
                 "name": "Tomber ___",
                 "emoji": "⬇️",
-                "words": ["POMMES", "OS", "PANNEAU", "CHARME"]
+                "words": [
+                    "POMMES",
+                    "OS",
+                    "PANNEAU",
+                    "CHARME"
+                ]
             }
         ]
     },
@@ -1963,22 +3503,42 @@
             {
                 "name": "Parties du cœur",
                 "emoji": "🫀",
-                "words": ["OREILLETTE", "VENTRICULE", "MYOCARDE", "VALVULE"]
+                "words": [
+                    "OREILLETTE",
+                    "VENTRICULE",
+                    "MYOCARDE",
+                    "VALVULE"
+                ]
             },
             {
                 "name": "Ont un col",
                 "emoji": "👔",
-                "words": ["BOUTEILLE", "CHEMISE", "FÉMUR", "UTÉRUS"]
+                "words": [
+                    "BOUTEILLE",
+                    "CHEMISE",
+                    "FÉMUR",
+                    "UTÉRUS"
+                ]
             },
             {
                 "name": "Treize desserts provençaux",
                 "emoji": "🎄",
-                "words": ["NOUGAT", "POMPE", "DATTE", "MENDIANT"]
+                "words": [
+                    "NOUGAT",
+                    "POMPE",
+                    "DATTE",
+                    "MENDIANT"
+                ]
             },
             {
                 "name": "Se prononcent comme une lettre grecque",
                 "emoji": "🏛️",
-                "words": ["ROT", "TÔT", "MUE", "NUE"]
+                "words": [
+                    "ROT",
+                    "TÔT",
+                    "MUE",
+                    "NUE"
+                ]
             }
         ]
     },
@@ -1989,22 +3549,42 @@
             {
                 "name": "Parties d'un ukulélé",
                 "emoji": "🎸",
-                "words": ["MANCHE", "CORDE", "CORPS", "TÊTE"]
+                "words": [
+                    "MANCHE",
+                    "CORDE",
+                    "CORPS",
+                    "TÊTE"
+                ]
             },
             {
                 "name": "Parties d'un vêtement",
                 "emoji": "👕",
-                "words": ["COL", "POCHE", "PAN", "BOUTON"]
+                "words": [
+                    "COL",
+                    "POCHE",
+                    "PAN",
+                    "BOUTON"
+                ]
             },
             {
                 "name": "Parties d'un formulaire",
                 "emoji": "📝",
-                "words": ["MENU", "TEXTE", "CHAMP", "LISTE"]
+                "words": [
+                    "MENU",
+                    "TEXTE",
+                    "CHAMP",
+                    "LISTE"
+                ]
             },
             {
                 "name": "___ postal(e)",
                 "emoji": "📮",
-                "words": ["TRAIN", "CODE", "BANQUE", "COMPTE"]
+                "words": [
+                    "TRAIN",
+                    "CODE",
+                    "BANQUE",
+                    "COMPTE"
+                ]
             }
         ]
     },
@@ -2014,22 +3594,42 @@
             {
                 "name": "Arbres fruitiers",
                 "emoji": "🍒",
-                "words": ["POMMIER", "CERISIER", "FIGUIER", "PRUNIER"]
+                "words": [
+                    "POMMIER",
+                    "CERISIER",
+                    "FIGUIER",
+                    "PRUNIER"
+                ]
             },
             {
                 "name": "Ont des aiguilles",
                 "emoji": "🕰️",
-                "words": ["SAPIN", "HORLOGE", "SERINGUE", "BOUSSOLE"]
+                "words": [
+                    "SAPIN",
+                    "HORLOGE",
+                    "SERINGUE",
+                    "BOUSSOLE"
+                ]
             },
             {
                 "name": "Soldats de la Grande Armée",
                 "emoji": "🎖️",
-                "words": ["HUSSARD", "DRAGON", "CUIRASSIER", "GRENADIER"]
+                "words": [
+                    "HUSSARD",
+                    "DRAGON",
+                    "CUIRASSIER",
+                    "GRENADIER"
+                ]
             },
             {
                 "name": "Faire le ___",
                 "emoji": "🤸",
-                "words": ["POIRIER", "ZOUAVE", "PAON", "MUR"]
+                "words": [
+                    "POIRIER",
+                    "ZOUAVE",
+                    "PAON",
+                    "MUR"
+                ]
             }
         ]
     },
@@ -2040,22 +3640,42 @@
             {
                 "name": "Matériel scolaire",
                 "emoji": "✏️",
-                "words": ["COLLE", "FEUILLE", "RÈGLE", "LIVRE"]
+                "words": [
+                    "COLLE",
+                    "FEUILLE",
+                    "RÈGLE",
+                    "LIVRE"
+                ]
             },
             {
                 "name": "Activités créatives",
                 "emoji": "🎨",
-                "words": ["BRICOLAGE", "PEINTURE", "DANSE", "MUSIQUE"]
+                "words": [
+                    "BRICOLAGE",
+                    "PEINTURE",
+                    "DANSE",
+                    "MUSIQUE"
+                ]
             },
             {
                 "name": "Sortes de cartes",
                 "emoji": "🪪",
-                "words": ["IDENTITÉ", "VISITE", "GRISE", "CANTINE"]
+                "words": [
+                    "IDENTITÉ",
+                    "VISITE",
+                    "GRISE",
+                    "CANTINE"
+                ]
             },
             {
                 "name": "Casser ___",
                 "emoji": "🔨",
-                "words": ["VOIX", "CROÛTE", "TIRELIRE", "PIEDS"]
+                "words": [
+                    "VOIX",
+                    "CROÛTE",
+                    "TIRELIRE",
+                    "PIEDS"
+                ]
             }
         ]
     },
@@ -2065,22 +3685,42 @@
             {
                 "name": "Poisons",
                 "emoji": "☠️",
-                "words": ["ARSENIC", "CIGUË", "CURARE", "STRYCHNINE"]
+                "words": [
+                    "ARSENIC",
+                    "CIGUË",
+                    "CURARE",
+                    "STRYCHNINE"
+                ]
             },
             {
                 "name": "Personnages des Trois Mousquetaires",
                 "emoji": "⚔️",
-                "words": ["PORTHOS", "ARAMIS", "D’ARTAGNAN", "MILADY"]
+                "words": [
+                    "PORTHOS",
+                    "ARAMIS",
+                    "D’ARTAGNAN",
+                    "MILADY"
+                ]
             },
             {
                 "name": "Parfums célèbres",
                 "emoji": "🌸",
-                "words": ["POISON", "OPIUM", "SHALIMAR", "ANGEL"]
+                "words": [
+                    "POISON",
+                    "OPIUM",
+                    "SHALIMAR",
+                    "ANGEL"
+                ]
             },
             {
                 "name": "Montagnes grecques",
                 "emoji": "⛰️",
-                "words": ["ATHOS", "OLYMPE", "PÉLION", "OSSA"]
+                "words": [
+                    "ATHOS",
+                    "OLYMPE",
+                    "PÉLION",
+                    "OSSA"
+                ]
             }
         ]
     },
@@ -2091,22 +3731,42 @@
             {
                 "name": "Roberts célèbres",
                 "emoji": "🎬",
-                "words": ["MERLE", "D’ÉCOSSE", "DE NIRO", "PLANT"]
+                "words": [
+                    "MERLE",
+                    "D’ÉCOSSE",
+                    "DE NIRO",
+                    "PLANT"
+                ]
             },
             {
                 "name": "Tactiques d'échecs",
                 "emoji": "♟️",
-                "words": ["FOURCHETTE", "RAYON X", "CLOUAGE", "MOULIN"]
+                "words": [
+                    "FOURCHETTE",
+                    "RAYON X",
+                    "CLOUAGE",
+                    "MOULIN"
+                ]
             },
             {
                 "name": "Train ___",
                 "emoji": "🚂",
-                "words": ["ÉLECTRIQUE", "TRAIN", "DE VIE", "DE SÉNATEUR"]
+                "words": [
+                    "ÉLECTRIQUE",
+                    "TRAIN",
+                    "DE VIE",
+                    "DE SÉNATEUR"
+                ]
             },
             {
                 "name": "Mine ___",
                 "emoji": "⛏️",
-                "words": ["DE RIEN", "AURIFÈRE", "NAVALE", "DE CRAYON"]
+                "words": [
+                    "DE RIEN",
+                    "AURIFÈRE",
+                    "NAVALE",
+                    "DE CRAYON"
+                ]
             }
         ]
     },
@@ -2116,22 +3776,42 @@
             {
                 "name": "Vents violents",
                 "emoji": "🌪️",
-                "words": ["TEMPÊTE", "BOURRASQUE", "CYCLONE", "TYPHON"]
+                "words": [
+                    "TEMPÊTE",
+                    "BOURRASQUE",
+                    "CYCLONE",
+                    "TYPHON"
+                ]
             },
             {
                 "name": "Types de navires",
                 "emoji": "⛵",
-                "words": ["GALION", "BRICK", "GOÉLETTE", "CORVETTE"]
+                "words": [
+                    "GALION",
+                    "BRICK",
+                    "GOÉLETTE",
+                    "CORVETTE"
+                ]
             },
             {
                 "name": "Avions Dassault",
                 "emoji": "✈️",
-                "words": ["MIRAGE", "FALCON", "MYSTÈRE", "OURAGAN"]
+                "words": [
+                    "MIRAGE",
+                    "FALCON",
+                    "MYSTÈRE",
+                    "OURAGAN"
+                ]
             },
             {
                 "name": "Modèles Renault",
                 "emoji": "🚗",
-                "words": ["DAUPHINE", "ESPACE", "FRÉGATE", "RAFALE"]
+                "words": [
+                    "DAUPHINE",
+                    "ESPACE",
+                    "FRÉGATE",
+                    "RAFALE"
+                ]
             }
         ]
     },
@@ -2141,22 +3821,42 @@
             {
                 "name": "Chaussures d'intérieur",
                 "emoji": "🥿",
-                "words": ["PANTOUFLE", "BABOUCHE", "CHARENTAISE", "SAVATE"]
+                "words": [
+                    "PANTOUFLE",
+                    "BABOUCHE",
+                    "CHARENTAISE",
+                    "SAVATE"
+                ]
             },
             {
                 "name": "Viennoiseries",
                 "emoji": "🥐",
-                "words": ["BRIOCHE", "CHOCOLATINE", "SUISSE", "CHAUSSON"]
+                "words": [
+                    "BRIOCHE",
+                    "CHOCOLATINE",
+                    "SUISSE",
+                    "CHAUSSON"
+                ]
             },
             {
                 "name": "Phases de la Lune",
                 "emoji": "🌙",
-                "words": ["CROISSANT", "QUARTIER", "GIBBEUSE", "PLEINE"]
+                "words": [
+                    "CROISSANT",
+                    "QUARTIER",
+                    "GIBBEUSE",
+                    "PLEINE"
+                ]
             },
             {
                 "name": "Font un autre mot avec -ETTE",
                 "emoji": "➕",
-                "words": ["LUNE", "BAGUE", "GALE", "MOUE"]
+                "words": [
+                    "LUNE",
+                    "BAGUE",
+                    "GALE",
+                    "MOUE"
+                ]
             }
         ]
     },
@@ -2167,22 +3867,42 @@
             {
                 "name": "Papeterie",
                 "emoji": "📝",
-                "words": ["STYLO", "PLUME", "CAHIER", "FEUILLE"]
+                "words": [
+                    "STYLO",
+                    "PLUME",
+                    "CAHIER",
+                    "FEUILLE"
+                ]
             },
             {
                 "name": "Précédés de « télé »",
                 "emoji": "📺",
-                "words": ["VISION", "GRAPHIE", "PORTATION", "PHONE"]
+                "words": [
+                    "VISION",
+                    "GRAPHIE",
+                    "PORTATION",
+                    "PHONE"
+                ]
             },
             {
                 "name": "Dans les crèmes anti-âge",
                 "emoji": "🧴",
-                "words": ["COLLAGÈNE", "RÉTINOL", "PEPTIDE", "ACIDE HYALURONIQUE"]
+                "words": [
+                    "COLLAGÈNE",
+                    "RÉTINOL",
+                    "PEPTIDE",
+                    "ACIDE HYALURONIQUE"
+                ]
             },
             {
                 "name": "Structures de l'œil",
                 "emoji": "👁️",
-                "words": ["CORNÉE", "SCLÉROTIQUE", "CHOROÏDE", "RÉTINE"]
+                "words": [
+                    "CORNÉE",
+                    "SCLÉROTIQUE",
+                    "CHOROÏDE",
+                    "RÉTINE"
+                ]
             }
         ]
     },
@@ -2192,22 +3912,42 @@
             {
                 "name": "Parties d'une chaussure",
                 "emoji": "👟",
-                "words": ["SEMELLE", "LACET", "LANGUETTE", "ŒILLET"]
+                "words": [
+                    "SEMELLE",
+                    "LACET",
+                    "LANGUETTE",
+                    "ŒILLET"
+                ]
             },
             {
                 "name": "Harnachement du cheval",
                 "emoji": "🐴",
-                "words": ["SELLE", "MORS", "RÊNES", "SANGLE"]
+                "words": [
+                    "SELLE",
+                    "MORS",
+                    "RÊNES",
+                    "SANGLE"
+                ]
             },
             {
                 "name": "Pièces d'armure",
                 "emoji": "🛡️",
-                "words": ["HEAUME", "CUIRASSE", "GANTELET", "JAMBIÈRE"]
+                "words": [
+                    "HEAUME",
+                    "CUIRASSE",
+                    "GANTELET",
+                    "JAMBIÈRE"
+                ]
             },
             {
                 "name": "Tourner ___",
                 "emoji": "🔄",
-                "words": ["PAGE", "BRIDE", "CASAQUE", "TALONS"]
+                "words": [
+                    "PAGE",
+                    "BRIDE",
+                    "CASAQUE",
+                    "TALONS"
+                ]
             }
         ]
     },
@@ -2217,22 +3957,42 @@
             {
                 "name": "Gâteaux",
                 "emoji": "🍰",
-                "words": ["FRAISIER", "BABA", "SAVARIN", "OPÉRA"]
+                "words": [
+                    "FRAISIER",
+                    "BABA",
+                    "SAVARIN",
+                    "OPÉRA"
+                ]
             },
             {
                 "name": "Lors d'un orage",
                 "emoji": "⛈️",
-                "words": ["FOUDRE", "AVERSE", "GRÊLON", "TROMBE"]
+                "words": [
+                    "FOUDRE",
+                    "AVERSE",
+                    "GRÊLON",
+                    "TROMBE"
+                ]
             },
             {
                 "name": "Divinités de l'amour",
                 "emoji": "💘",
-                "words": ["ÉROS", "APHRODITE", "FREYA", "HATHOR"]
+                "words": [
+                    "ÉROS",
+                    "APHRODITE",
+                    "FREYA",
+                    "HATHOR"
+                ]
             },
             {
                 "name": "Rennes du Père Noël",
                 "emoji": "🦌",
-                "words": ["TONNERRE", "ÉCLAIR", "CUPIDON", "DANSEUR"]
+                "words": [
+                    "TONNERRE",
+                    "ÉCLAIR",
+                    "CUPIDON",
+                    "DANSEUR"
+                ]
             }
         ]
     },
@@ -2243,22 +4003,42 @@
             {
                 "name": "Boule de…",
                 "emoji": "🔮",
-                "words": ["CRISTAL", "PÉTANQUE", "NEIGE", "PAPIER"]
+                "words": [
+                    "CRISTAL",
+                    "PÉTANQUE",
+                    "NEIGE",
+                    "PAPIER"
+                ]
             },
             {
                 "name": "Termes d'échecs",
                 "emoji": "♟️",
-                "words": ["FORTERESSE", "DAME", "FOURCHETTE", "PROMOTION"]
+                "words": [
+                    "FORTERESSE",
+                    "DAME",
+                    "FOURCHETTE",
+                    "PROMOTION"
+                ]
             },
             {
                 "name": "Finissent par une couleur",
                 "emoji": "🎨",
-                "words": ["OUVERT", "AIGRIS", "GUIMAUVE", "PATINOIRE"]
+                "words": [
+                    "OUVERT",
+                    "AIGRIS",
+                    "GUIMAUVE",
+                    "PATINOIRE"
+                ]
             },
             {
                 "name": "Commencent comme un élément, à l'oral",
                 "emoji": "🌍",
-                "words": ["FEUTRE", "HÔPITAL", "AIRELLE", "TERMINAL"]
+                "words": [
+                    "FEUTRE",
+                    "HÔPITAL",
+                    "AIRELLE",
+                    "TERMINAL"
+                ]
             }
         ]
     },
@@ -2268,22 +4048,42 @@
             {
                 "name": "Instruments de percussion",
                 "emoji": "🥁",
-                "words": ["CYMBALE", "TIMBALE", "BONGO", "TAMBOURIN"]
+                "words": [
+                    "CYMBALE",
+                    "TIMBALE",
+                    "BONGO",
+                    "TAMBOURIN"
+                ]
             },
             {
                 "name": "Lave-linge",
                 "emoji": "🧺",
-                "words": ["TAMBOUR", "HUBLOT", "ESSORAGE", "PRÉLAVAGE"]
+                "words": [
+                    "TAMBOUR",
+                    "HUBLOT",
+                    "ESSORAGE",
+                    "PRÉLAVAGE"
+                ]
             },
             {
                 "name": "Se remontent",
                 "emoji": "⤴️",
-                "words": ["MONTRE", "MORAL", "PENTE", "COURANT"]
+                "words": [
+                    "MONTRE",
+                    "MORAL",
+                    "PENTE",
+                    "COURANT"
+                ]
             },
             {
                 "name": "Anagrammes de capitales",
                 "emoji": "🔀",
-                "words": ["SOLO", "ORME", "MAIL", "NUITS"]
+                "words": [
+                    "SOLO",
+                    "ORME",
+                    "MAIL",
+                    "NUITS"
+                ]
             }
         ]
     },
@@ -2293,22 +4093,87 @@
             {
                 "name": "Appareils électroménagers",
                 "emoji": "🔌",
-                "words": ["BOUILLOIRE", "GRILLE-PAIN", "MIXEUR", "FRITEUSE"]
+                "words": [
+                    "BOUILLOIRE",
+                    "GRILLE-PAIN",
+                    "MIXEUR",
+                    "FRITEUSE"
+                ]
             },
             {
                 "name": "Ont une coquille",
                 "emoji": "🐚",
-                "words": ["HUÎTRE", "ESCARGOT", "NOIX", "ŒUF"]
+                "words": [
+                    "HUÎTRE",
+                    "ESCARGOT",
+                    "NOIX",
+                    "ŒUF"
+                ]
             },
             {
                 "name": "La tête, familièrement",
                 "emoji": "🧠",
-                "words": ["CAFETIÈRE", "CITRON", "CABOCHE", "CIBOULOT"]
+                "words": [
+                    "CAFETIÈRE",
+                    "CITRON",
+                    "CABOCHE",
+                    "CIBOULOT"
+                ]
             },
             {
                 "name": "Une lettre + un animal",
                 "emoji": "🐾",
-                "words": ["FOIE", "ACHAT", "BOURSE", "CRAIE"]
+                "words": [
+                    "FOIE",
+                    "ACHAT",
+                    "BOURSE",
+                    "CRAIE"
+                ]
+            }
+        ]
+    },
+    {
+        "date": "2026-12-24",
+        "groups": [
+            {
+                "name": "Volailles",
+                "emoji": "🐔",
+                "words": [
+                    "PINTADE",
+                    "DINDE",
+                    "OIE",
+                    "CHAPON"
+                ]
+            },
+            {
+                "name": "Dans la cheminée",
+                "emoji": "🔥",
+                "words": [
+                    "BRAISE",
+                    "SUIE",
+                    "BÛCHE",
+                    "CENDRE"
+                ]
+            },
+            {
+                "name": "Père ___",
+                "emoji": "👨",
+                "words": [
+                    "GORIOT",
+                    "NOËL",
+                    "LACHAISE",
+                    "FOUETTARD"
+                ]
+            },
+            {
+                "name": "Cachent un pays",
+                "emoji": "🌍",
+                "words": [
+                    "GUIRLANDE",
+                    "INCUBATEUR",
+                    "ANOMALIE",
+                    "ROMANCE"
+                ]
             }
         ]
     }
