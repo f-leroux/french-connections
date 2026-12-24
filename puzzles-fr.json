@@ -2336,5 +2336,30 @@
                 "words": ["GUIRLANDE", "INCUBATEUR", "ANOMALIE", "ROMANCE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-25",
+        "groups": [
+            {
+                "name": "Décorent le sapin",
+                "emoji": "🎄",
+                "words": ["BOULE", "ÉTOILE", "CLOCHETTE", "RUBAN"]
+            },
+            {
+                "name": "Eau ___",
+                "emoji": "💧",
+                "words": ["PLATE", "GAZEUSE", "BÉNITE", "LOURDE"]
+            },
+            {
+                "name": "Ont une ou plusieurs mèches",
+                "emoji": "🧨",
+                "words": ["BOUGIE", "PÉTARD", "PERCEUSE", "PERRUQUE"]
+            },
+            {
+                "name": "Commencent un chant de Noël",
+                "emoji": "🎶",
+                "words": ["DOUCE", "MINUIT", "PETIT", "VIVE"]
+            }
+        ]
     }
 ]
