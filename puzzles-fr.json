@@ -2361,5 +2361,30 @@
                 "words": ["DOUCE", "MINUIT", "PETIT", "VIVE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-26",
+        "groups": [
+            {
+                "name": "En prison",
+                "emoji": "⛓️",
+                "words": ["PARLOIR", "MITARD", "CELLULE", "BARREAU"]
+            },
+            {
+                "name": "Se serrent",
+                "emoji": "🔧",
+                "words": ["ÉCROU", "FREIN", "CEINTURE", "MAIN"]
+            },
+            {
+                "name": "Ont un noyau",
+                "emoji": "🍑",
+                "words": ["PÊCHE", "AVOCAT", "ATOME", "TERRE"]
+            },
+            {
+                "name": "Formés de deux notes de musique",
+                "emoji": "🎼",
+                "words": ["DODO", "FADO", "DORÉ", "MIMI"]
+            }
+        ]
     }
 ]
