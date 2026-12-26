@@ -2386,5 +2386,30 @@
                 "words": ["DODO", "FADO", "DORÉ", "MIMI"]
             }
         ]
+    },
+    {
+        "date": "2026-12-27",
+        "groups": [
+            {
+                "name": "En camping",
+                "emoji": "🏕️",
+                "words": ["RÉCHAUD", "DUVET", "LANTERNE", "SARDINE"]
+            },
+            {
+                "name": "Se gonflent",
+                "emoji": "🎈",
+                "words": ["PNEU", "BOUÉE", "VOILE", "MATELAS"]
+            },
+            {
+                "name": "On les dresse",
+                "emoji": "📋",
+                "words": ["TENTE", "TABLE", "CHIEN", "BILAN"]
+            },
+            {
+                "name": "Commencent par une partie du corps",
+                "emoji": "🦴",
+                "words": ["BRASERO", "COUSSIN", "DOSSIER", "MAINATE"]
+            }
+        ]
     }
 ]
