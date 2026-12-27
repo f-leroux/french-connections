@@ -2411,5 +2411,31 @@
                 "words": ["BRASERO", "COUSSIN", "DOSSIER", "MAINATE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-28",
+        "author": "Unhealthy Librarian",
+        "groups": [
+            {
+                "name": "Porte atteinte à l'intégrité physique",
+                "emoji": "👊",
+                "words": ["FRAPPE", "ASSAILLE", "ASSOMME", "TUE"]
+            },
+            {
+                "name": "Exceptions aux règles du pluriel en -aux",
+                "emoji": "✍️",
+                "words": ["PORTAIL", "FESTIVAL", "RAIL", "BANAL"]
+            },
+            {
+                "name": "On peut les changer",
+                "emoji": "🔄",
+                "words": ["ROUE", "COUCHE", "CHOSES", "AVIS"]
+            },
+            {
+                "name": "Parties du corps en latin",
+                "emoji": "🏛️",
+                "words": ["OS", "CAPUT", "CRUS", "COR"]
+            }
+        ]
     }
 ]
