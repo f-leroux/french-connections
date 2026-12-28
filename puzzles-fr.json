@@ -2437,5 +2437,31 @@
                 "words": ["OS", "CAPUT", "CRUS", "COR"]
             }
         ]
+    },
+    {
+        "date": "2026-12-29",
+        "author": "pasteis de nata",
+        "groups": [
+            {
+                "name": "Registres de langue",
+                "emoji": "🗣️",
+                "words": ["COURANT", "FAMILIER", "SOUTENU", "ARGOTIQUE"]
+            },
+            {
+                "name": "Tons de rouge",
+                "emoji": "🟥",
+                "words": ["CRAMOISI", "ÉCREVISSE", "BORDEAUX", "BRIQUE"]
+            },
+            {
+                "name": "Homonymes de villes françaises",
+                "emoji": "🏙️",
+                "words": ["LION", "TOUR", "POT", "ORANGE"]
+            },
+            {
+                "name": "Mots d'origine tchèque",
+                "emoji": "🇨🇿",
+                "words": ["ROBOT", "POLKA", "OBUS", "PISTOLE"]
+            }
+        ]
     }
 ]
