@@ -2463,5 +2463,31 @@
                 "words": ["ROBOT", "POLKA", "OBUS", "PISTOLE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-30",
+        "author": "Caly",
+        "groups": [
+            {
+                "name": "Maladies du Moyen Âge",
+                "emoji": "🤒",
+                "words": ["LÈPRE", "TYPHUS", "VARIOLE", "TUBERCULOSE"]
+            },
+            {
+                "name": "Personnages de la mythologie grecque",
+                "emoji": "🏛️",
+                "words": ["CHRONOS", "PANACÉE", "ŒDIPE", "ACHILLE"]
+            },
+            {
+                "name": "Mots où « CH » se prononce « K »",
+                "emoji": "🗣️",
+                "words": ["CHOLÉRA", "ORCHIDÉE", "PSYCHOLOGUE", "ARCHAÏQUE"]
+            },
+            {
+                "name": "Dans le titre d'une œuvre d'Albert Camus",
+                "emoji": "📖",
+                "words": ["ÉTRANGER", "SISYPHE", "CHUTE", "PESTE"]
+            }
+        ]
     }
 ]
