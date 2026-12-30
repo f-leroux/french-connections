@@ -2489,5 +2489,30 @@
                 "words": ["ÉTRANGER", "SISYPHE", "CHUTE", "PESTE"]
             }
         ]
+    },
+    {
+        "date": "2026-12-31",
+        "groups": [
+            {
+                "name": "Accessoires de fête",
+                "emoji": "🎉",
+                "words": ["CONFETTI", "COTILLON", "SERPENTIN", "BALLON"]
+            },
+            {
+                "name": "Héros de séries policières",
+                "emoji": "🕵️",
+                "words": ["COLUMBO", "MONK", "MAGNUM", "BALTHAZAR"]
+            },
+            {
+                "name": "Grandes bouteilles de champagne",
+                "emoji": "🍾",
+                "words": ["JÉROBOAM", "RÉHOBOAM", "MATHUSALEM", "NABUCHODONOSOR"]
+            },
+            {
+                "name": "Cachent une unité de temps",
+                "emoji": "⏳",
+                "words": ["CHAMOIS", "SÉJOUR", "HEUREUX", "TANNÉE"]
+            }
+        ]
     }
 ]
