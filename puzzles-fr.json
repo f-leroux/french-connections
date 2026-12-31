@@ -2514,5 +2514,30 @@
                 "words": ["CHAMOIS", "SÉJOUR", "HEUREUX", "TANNÉE"]
             }
         ]
+    },
+    {
+        "date": "2027-01-01",
+        "groups": [
+            {
+                "name": "Vœux du Nouvel An",
+                "emoji": "🎉",
+                "words": ["SANTÉ", "BONHEUR", "AMOUR", "PROSPÉRITÉ"]
+            },
+            {
+                "name": "Bijoux",
+                "emoji": "💍",
+                "words": ["ALLIANCE", "CHEVALIÈRE", "BROCHE", "RIVIÈRE"]
+            },
+            {
+                "name": "Se jouent en solo",
+                "emoji": "🧩",
+                "words": ["SOLITAIRE", "RÉUSSITE", "SUDOKU", "DÉMINEUR"]
+            },
+            {
+                "name": "Commencent par un métal",
+                "emoji": "⛏️",
+                "words": ["PLOMBIER", "ORFÈVRE", "FERMIER", "ARGENTINE"]
+            }
+        ]
     }
 ]
