@@ -2539,5 +2539,31 @@
                 "words": ["PLOMBIER", "ORFÈVRE", "FERMIER", "ARGENTINE"]
             }
         ]
+    },
+    {
+        "date": "2027-01-02",
+        "author": "pasteis de nata",
+        "groups": [
+            {
+                "name": "Créations de la Révolution française",
+                "emoji": "🏛️",
+                "words": ["GUILLOTINE", "DÉPARTEMENT", "CONSTITUTION", "RÉPUBLIQUE"]
+            },
+            {
+                "name": "Associés à la culture irlandaise",
+                "emoji": "☘️",
+                "words": ["RUGBY", "LUTIN", "TRÈFLE", "BIÈRE"]
+            },
+            {
+                "name": "Homophones de divinités",
+                "emoji": "⚡",
+                "words": ["TORT", "RAT", "ERRA", "BOUDA"]
+            },
+            {
+                "name": "Titres de poèmes français",
+                "emoji": "📜",
+                "words": ["ALBATROS", "LIBERTÉ", "CANCRE", "ISOLEMENT"]
+            }
+        ]
     }
 ]
