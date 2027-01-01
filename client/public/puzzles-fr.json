@@ -2565,5 +2565,31 @@
                 "words": ["ALBATROS", "LIBERTÉ", "CANCRE", "ISOLEMENT"]
             }
         ]
+    },
+    {
+        "date": "2027-01-03",
+        "author": "pasteis de nata",
+        "groups": [
+            {
+                "name": "Journaux",
+                "emoji": "📰",
+                "words": ["EXPRESS", "MONDE", "HUMANITÉ", "LIBÉRATION"]
+            },
+            {
+                "name": "Stations de métro",
+                "emoji": "🚇",
+                "words": ["LIÈGE", "CADET", "TÉLÉGRAPHE", "RÉPUBLIQUE"]
+            },
+            {
+                "name": "Débutent par une couleur, à l'oral",
+                "emoji": "🎨",
+                "words": ["VERMINE", "ROUGE-GORGE", "BLEUET", "ROSACE"]
+            },
+            {
+                "name": "Mots empruntés par l'anglais",
+                "emoji": "💂",
+                "words": ["DÉJÀ-VU", "CAFÉ", "PROTÉGÉ", "AMUSE-BOUCHE"]
+            }
+        ]
     }
 ]
